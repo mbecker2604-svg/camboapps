@@ -290,6 +290,7 @@ export const pricing = {
 
 // Arbeitstitel – Namen, Texte und Screenshots bitte ergänzen.
 // Screenshot: Datei nach public/screenshots/ legen und z. B. screenshot: '/screenshots/sicher-im-netz.png' setzen.
+// Derzeit nicht auf der Website (Abschnitt „Eigene Apps“ ausgeblendet).
 export const apps = [
   {
     id: 'sicher-im-netz',

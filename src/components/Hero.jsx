@@ -162,6 +162,21 @@ export default function Hero() {
           </linearGradient>
         </defs>
         <path d={`M${ridgePoints.replace(/ /g, ' L')} V640 H0Z`} fill="url(#h-mid)" />
+        {/* Sendemast auf dem Hauptgipfel (wie auf dem Grünten): Fuß steckt im Berg, Schnee und Grat liegen darüber */}
+        <g className="mast">
+          <path d="M1144 226 L1156 226 L1151.6 174 L1148.4 174Z" style={{ fill: 'var(--mast)' }} />
+          <path d="M1145.5 210 L1154.5 198 M1154.5 210 L1145.5 198 M1146.5 194 L1153.5 184 M1153.5 194 L1146.5 184" style={{ stroke: 'var(--mast-line)' }} strokeWidth="1.2" />
+          <rect x="1144.5" y="186" width="11" height="3.6" rx="1" style={{ fill: 'var(--mast)' }} />
+          <path d="M1150 174 V162" style={{ stroke: 'var(--mast)' }} strokeWidth="2" strokeLinecap="round" />
+          <circle className="mast-tip" cx="1150" cy="157" r="4" fill="#FF6B4A" />
+          {[
+            'M1157.66 150.57A10 10 0 0 1 1157.66 163.43 M1142.34 150.57A10 10 0 0 0 1142.34 163.43',
+            'M1164.55 144.79A19 19 0 0 1 1164.55 169.21 M1135.45 144.79A19 19 0 0 0 1135.45 169.21',
+            'M1171.45 139.00A28 28 0 0 1 1171.45 175.00 M1128.55 139.00A28 28 0 0 0 1128.55 175.00',
+          ].map((d, i) => (
+            <path key={i} className="signal-wave" d={d} fill="none" stroke="#FF6B4A" strokeWidth="2.4" strokeLinecap="round" style={{ animationDelay: `${2.2 + i * 0.35}s` }} />
+          ))}
+        </g>
         {peakIdx.map((i) => (
           <path key={i} d={snowCap(ridge[i], i === MAIN ? 50 : 32, i === MAIN ? 62 : 38)} fill="#F5F7FB" opacity={i === MAIN ? 0.95 : 0.8} />
         ))}
@@ -172,7 +187,7 @@ export default function Hero() {
           </g>
         ))}
         <polyline className="ridge-line" points={ridgePoints} fill="none" style={{ stroke: 'var(--ridge)' }} strokeWidth="2.5" strokeLinejoin="round" />
-        {ridge.slice(1, -1).map(([x, y], i) => (
+        {ridge.slice(1, -1).map(([x, y], i) => i + 1 === MAIN ? null : (
           <circle
             key={i}
             className="ridge-node"
@@ -187,21 +202,6 @@ export default function Hero() {
             }}
           />
         ))}
-        {/* Sendemast auf dem Hauptgipfel (wie auf dem Grünten) mit Funkwellen */}
-        <g className="mast">
-          <path d="M1139 219 L1161 219 L1153 146 L1147 146Z" style={{ fill: 'var(--mast)' }} />
-          <path d="M1141 205 L1158 190 M1159 205 L1142 190 M1143 186 L1156 172 M1157 186 L1144 172 M1145 168 L1154 156 M1155 168 L1146 156" stroke="var(--mast-line)" strokeWidth="1.6" />
-          <rect x="1141" y="160" width="18" height="6" rx="1.5" style={{ fill: 'var(--mast)' }} />
-          <path d="M1150 146 V126" style={{ stroke: 'var(--mast)' }} strokeWidth="3" strokeLinecap="round" />
-          <circle className="mast-tip" cx="1150" cy="118" r="6" fill="#FF6B4A" />
-          {[
-            'M1162.26 107.72A16 16 0 0 1 1162.26 128.28 M1137.74 107.72A16 16 0 0 0 1137.74 128.28',
-            'M1172.98 98.72A30 30 0 0 1 1172.98 137.28 M1127.02 98.72A30 30 0 0 0 1127.02 137.28',
-            'M1183.71 89.72A44 44 0 0 1 1183.71 146.28 M1116.29 89.72A44 44 0 0 0 1116.29 146.28',
-          ].map((d, i) => (
-            <path key={i} className="signal-wave" d={d} fill="none" stroke="#FF6B4A" strokeWidth="3" strokeLinecap="round" style={{ animationDelay: `${2.2 + i * 0.35}s` }} />
-          ))}
-        </g>
       </svg>
 
       {/* Vordergrund mit Kempten-Silhouette und Iller */}

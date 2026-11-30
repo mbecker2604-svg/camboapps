@@ -3,7 +3,7 @@
 ## Offen – braucht deine Entscheidung oder Zuarbeit
 
 - **Steuerstatus** klären (Kleinunternehmer oder Regelbesteuerung), dann in `src/content.js` `pricing.vatMode` auf `'klein'` oder `'regel'` setzen. Der Hinweis unter den Preisen ändert sich automatisch.
-- **App-Screenshots** liefern: Bilder nach `public/screenshots/` legen, dann baue ich sie in die Handy-Rahmen ein.
+- **Referenzen** liefern: sobald echte Kundenprojekte da sind, kommen sie auf die Seite (der ausgeblendete Abschnitt „Eigene Apps“ in `Sections.jsx` kann dafür wiederverwendet werden).
 - **Hosting** wählen (siehe `DEPLOY.md`), danach Anbieter in `src/content.js` → `hosting` eintragen und Seite hochladen.
 - **FAQ-Antworten prüfen**: Nutzungsrechte/Quellcode, Projektdauer, Zahlungsplan (50/50) und Texte für 90 €/Seite sind Vorschläge – bitte bestätigen oder anpassen (`src/content.js` → `faq`).
 - **Fachartikel gegenlesen**, sie erscheinen unter deinem Namen.
@@ -12,10 +12,11 @@
 
 ## Erledigt
 
+- **Abschnitt „Eigene Apps“ ausgeblendet** (30.11.2026): zu wenig für Werbung, Referenzen folgen. Kennzahl „4 eigene Apps“ ersetzt durch „Prof. für Informatik“.
 - **Auftragszettel-Demo im Dunkelmodus** (30.11.2026): Handy-App „Elektro Funkenflug“ folgt jetzt dem hellen/dunklen Design.
 - **Prototypen & E-Rechnung** (30.11.2026): neue Preis-Kategorien „Prototypen“ (ab 149 €, voll anrechenbar) und „E-Rechnung“ (Check 190 €, Einrichtung ab 490 €), in Leistungen, Infobox, Digital-Check, Preisrechner und FAQ. App-Prototyp 990 € → 490 €.
 - **Schreinerei-Demo neu** (30.11.2026): Schwarz & Gold, realistischere Räume (Küche mit Oberschränken, Schwebetreppe, Wohnwand, Esstisch).
-- **Logo vereinfacht, mit Sendemast** (30.11.2026): Gipfel-Linie mit Sendemast und Funkwellen (Grünten), überall: Kopfzeile, Fußzeile, Favicon, App-Icons, Vorschaubild, große Startgrafik.
+- **Logo vereinfacht, mit Sendemast** (30.11.2026): Gipfel-Linie mit kleinem, in den Berg integriertem Sendemast und Funkwellen (Grünten), überall: Kopfzeile, Fußzeile, Favicon, App-Icons, Vorschaubild, große Startgrafik.
 - **Vor dem Release** (30.11.2026): dunkles Design ist jetzt Standard, Schreinerei-Demo auch im Dunkelmodus, Hero-Text kontrastreicher, Kontaktformular bietet ohne PHP-Server (lokal) „Mit E-Mail-Programm senden“ an.
 - **Beispiel-Website ausgebaut** (30.11.2026): Schreinerei-Demo als Mini-Website mit 5 Bereichen, klickbaren Leistungen (Küchen, Treppen, Innenausbau, Möbel), Referenz-Galerie mit Filter und Großansicht, Über uns, funktionierendem Demo-Formular, Anruf-Knopf, Zurück-Knopf & Adresszeile, Handy-Menü.
 - **Digital-Check** (30.11.2026): Selbsttest in 4 Schritten (Branche & Größe, 10 Fragen zum Ist-Zustand, Wünsche, Ergebnis) mit Prozentwert, Empfehlungen inkl. Preisen, Branchenideen, Hinweisen zu BFSG und Förderung; Ergebnis landet im Kontaktformular. Startseite + `/digital-check/`.

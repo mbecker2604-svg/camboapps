@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
-import { Services, Trade, Pricing, Apps, Process, About } from './components/Sections.jsx'
+import { Services, Trade, Pricing, Process, About } from './components/Sections.jsx'
 import Calculator from './components/Calculator.jsx'
 import Faq from './components/Faq.jsx'
 import Showcase from './components/Showcase.jsx'
@@ -37,7 +37,6 @@ function Page({ path }) {
         <Process />
         <Pricing />
         <Calculator />
-        <Apps />
         <Faq />
         <WissenTeaser />
         <About />

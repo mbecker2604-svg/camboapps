@@ -317,6 +317,7 @@ function AppCard({ app, index }) {
   )
 }
 
+// Derzeit nicht eingebunden (eigene Apps). Kann später für Referenzen wiederverwendet werden.
 export function Apps() {
   return (
     <section className="section" id="apps">
@@ -386,7 +387,7 @@ export function About() {
             </a>
           </div>
           <ul className="about-facts">
-            <li><span>4</span> eigene Apps</li>
+            <li><span>Prof.</span> für Informatik</li>
             <li><span>Web · Apps · KI</span> Schwerpunkte</li>
             <li><span>Allgäu</span> Heimat</li>
           </ul>
