@@ -1,0 +1,39 @@
+# Backlog – camboapps.de
+
+## Offen – braucht deine Entscheidung oder Zuarbeit
+
+- **Steuerstatus** klären (Kleinunternehmer oder Regelbesteuerung), dann in `src/content.js` `pricing.vatMode` auf `'klein'` oder `'regel'` setzen. Der Hinweis unter den Preisen ändert sich automatisch.
+- **App-Screenshots** liefern: Bilder nach `public/screenshots/` legen, dann baue ich sie in die Handy-Rahmen ein.
+- **Hosting** wählen (siehe `DEPLOY.md`), danach Anbieter in `src/content.js` → `hosting` eintragen und Seite hochladen.
+- **FAQ-Antworten prüfen**: Nutzungsrechte/Quellcode, Projektdauer, Zahlungsplan (50/50) und Texte für 90 €/Seite sind Vorschläge – bitte bestätigen oder anpassen (`src/content.js` → `faq`).
+- **Fachartikel gegenlesen**, sie erscheinen unter deinem Namen.
+- **Kontaktformular**: Absender-Adresse kontakt@camboapps.de beim Hoster anlegen (siehe `DEPLOY.md`).
+- **Search Console** einrichten (Anleitung in `DEPLOY.md`).
+
+## Erledigt
+
+- **Beispiel-Website ausgebaut** (30.11.2026): Schreinerei-Demo als Mini-Website mit 5 Bereichen, klickbaren Leistungen (Küchen, Treppen, Innenausbau, Möbel), Referenz-Galerie mit Filter und Großansicht, Über uns, funktionierendem Demo-Formular, Anruf-Knopf, Zurück-Knopf & Adresszeile, Handy-Menü.
+- **Digital-Check** (30.11.2026): Selbsttest in 4 Schritten (Branche & Größe, 10 Fragen zum Ist-Zustand, Wünsche, Ergebnis) mit Prozentwert, Empfehlungen inkl. Preisen, Branchenideen, Hinweisen zu BFSG und Förderung; Ergebnis landet im Kontaktformular. Startseite + `/digital-check/`.
+- **Branchenideen** (30.11.2026): im Abschnitt „Für Handwerksbetriebe“ umschaltbar für Elektro, Sanitär & Heizung, Schreiner, Maler, Dachdecker & Zimmerer, Kfz, Bäckerei & Metzgerei, Friseur & Kosmetik.
+- **Barrierefreiheit als Zusatzleistung** (30.11.2026): Check 390 €, Umsetzung ab + 490 €; Info zum BFSG (seit 28.06.2025) auf der Startseite, im Digital-Check, in der FAQ und als Fachartikel.
+- **Neues Paket „Website + App“** (30.11.2026): ab 4.900 €, auch im Preisrechner.
+- **Beispielprojekte** (30.11.2026): Bereich „Beispiele“ (Startseite + `/beispiele/`) mit drei klar als fiktiv gekennzeichneten, interaktiven Demos: Handwerker-Website (Schreinerei Alpholz), digitaler Auftragszettel (Elektro Funkenflug), lokaler KI-Assistent (Sanitär Quellklar). Sobald echte Kundenprojekte da sind, ergänzen/ersetzen in `src/components/Showcase.jsx`.
+- **Google-Optimierung** (30.11.2026): echte Seitenadressen statt #, jede Seite beim Build als fertiges HTML, eigener Titel & Beschreibung pro Seite, `sitemap.xml`, `robots.txt`, strukturierte Daten (Betrieb in Kempten, FAQ, Artikel, Person), eigene 404-Seite.
+- **Vorschaubild & Icons** (30.11.2026): `og-image.png` für WhatsApp/LinkedIn, App-Icon fürs Handy, Web-Manifest.
+- **Preisrechner** (30.11.2026): Webseite, Web-App, App, KI; Startkunden-Preis, Förderhinweis, Ergebnis als Anfrage ins Formular.
+- **Kontaktformular** (30.11.2026): `kontakt.php` mit Spamschutz, Vorausfüllen aus Preisrechner und Preiskarten.
+- **FAQ** (30.11.2026): 8 Fragen, aufklappbar, als Google-FAQ ausgezeichnet.
+- **Fachartikel** (30.11.2026): Bereich „Wissen“ mit 4 Artikeln (KI im Handwerk, lokale KI, Handwerker-Website, Digitalbonus.Bayern).
+- **Porträtfoto eingebaut** (30.11.2026): `public/portrait.jpg`, rund auf der Über-mich-Seite und im Abschnitt „Warum Cambo?“.
+- **Über-mich-Seite** (30.11.2026): eigene Seite `#/ueber-mich` mit rundem Porträt (Farbring + Netzwerk-Knoten), Werdegang, Stärken; Link im Menü, im Footer und im Abschnitt „Warum Cambo?“.
+
+- **Startangebot für die ersten 5 Kunden** (30.11.2026): 25 % auf das erste Projekt, 3 Monate Betreuung gratis, kostenloser Digital-Check; Platzanzeige mit fünf Bergen, Hinweis im Startbild, Startkunden-Preis auf jeder Preiskarte.
+- **Schriften lokal eingebunden** (30.11.2026): Inter und Inter Display aus `public/fonts/`, keine externen Anfragen.
+- **Umsatzsteuer-Hinweis umschaltbar** (30.11.2026): `pricing.vatMode` in `src/content.js`.
+- **Veröffentlichung vorbereitet** (30.11.2026): `DEPLOY.md` mit Anleitung, `.htaccess` für HTTPS und Caching, Hosting-Angabe in der Datenschutzerklärung über `src/content.js`.
+- **Wechselnde Wörter ruhiger** (30.11.2026)
+- **Leuchtender Gipfel sichtbar** (30.11.2026)
+- **Zielgruppe KMU & Handwerk** (30.11.2026)
+- **Leistungen erweitert** um Webseiten und KI-Beratung (30.11.2026)
+- **Preise** mit umschaltbaren Kategorien (30.11.2026)
+- Helles Design als Standard, dunkles Design umschaltbar (30.11.2026)
