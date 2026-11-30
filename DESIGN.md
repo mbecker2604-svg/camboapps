@@ -7,8 +7,8 @@
 
 ## Logo
 
-- **Vereinfachte Bildmarke** (30.11.2026): ein Allgäuer Gipfel als türkise Linie auf Enzianblau, orangefarbener Punkt auf dem höchsten Gipfel. Bleibt auch als kleines Icon (Favicon, App-Icon) gut erkennbar.
-- Die frühere, detaillierte Version (Bergkette, Basilika St. Lorenz, Iller, Sterne) steckt noch im Vorschaubild `og-image.png`.
+- **Bildmarke** (30.11.2026): ein Allgäuer Gipfel als türkise Linie auf Enzianblau. Auf dem Gipfel steht ein **Sendemast** wie auf dem Grünten, mit orangefarbener Spitze und Funkwellen (Berge + digital). Bleibt auch als kleines Icon (Favicon, App-Icon) erkennbar.
+- Derselbe Sendemast steht groß auf dem Hauptgipfel der Startgrafik (Funkwellen pulsieren) und im Vorschaubild `og-image.png`.
 - Wortmarke: **cambo**apps · ALLGÄU (Gletscher-Türkis für „apps“)
 
 ## Farben
