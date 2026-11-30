@@ -48,13 +48,8 @@ export const services = [
   },
   {
     icon: 'tools',
-    title: 'Web-Apps & digitale Werkzeuge',
-    text: 'Auftragszettel, Zeiterfassung, Preisrechner oder Kundenportal: Software, die genau zu Ihren Abläufen passt, statt umgekehrt.',
-  },
-  {
-    icon: 'phone',
-    title: 'Mobile Apps',
-    text: 'Apps für iOS und Android, von der Idee über den klickbaren Prototyp bis zur Veröffentlichung im App Store.',
+    title: 'Apps & Web-Apps',
+    text: 'Auftragszettel, Zeiterfassung, Kundenportal oder eine App für iOS und Android: Software, die genau zu Ihren Abläufen passt, statt umgekehrt.',
   },
   {
     icon: 'brain',
@@ -62,9 +57,14 @@ export const services = [
     text: 'Was kann KI in Ihrem Betrieb wirklich leisten? Auf Wunsch mit lokalen Modellen, bei denen Ihre Daten im Haus bleiben.',
   },
   {
+    icon: 'receipt',
+    title: 'E-Rechnung',
+    text: 'XRechnung und ZUGFeRD empfangen und schreiben, passend zu Ihrer Software. Ab 2027 Pflicht für größere Betriebe, ab 2028 für alle.',
+  },
+  {
     icon: 'compass',
-    title: 'Beratung & Konzeption',
-    text: 'Ehrliche Einschätzung, was sich lohnt: Machbarkeit, Technikauswahl, Fördermöglichkeiten und ein klarer Plan.',
+    title: 'Prototypen & Beratung',
+    text: 'Erst ausprobieren, dann entscheiden: günstige klickbare Prototypen ab 149 €, ehrliche Einschätzung, Fördermöglichkeiten und ein klarer Plan.',
   },
   {
     icon: 'shield',
@@ -170,10 +170,68 @@ export const pricing = {
           name: 'App Start',
           price: 'ab 7.900 €',
           unit: 'einmalig',
-          features: ['App für iOS und Android', 'Veröffentlichung in den Stores', 'klickbarer Prototyp vorab (auch einzeln ab 990 €)'],
+          features: ['App für iOS und Android', 'Veröffentlichung in den Stores', 'klickbarer Prototyp vorab (auch einzeln ab 490 €)'],
         },
       ],
       note: 'Größere Projekte mit mehreren Rollen und Schnittstellen ab 14.000 € oder nach Aufwand.',
+    },
+    {
+      id: 'proto',
+      label: 'Prototypen',
+      plans: [
+        {
+          name: 'Website-Entwurf',
+          price: '149 €',
+          unit: 'einmalig',
+          features: ['Ihre Startseite als klickbarer Entwurf', 'mit Ihrem Logo, Ihren Farben und Fotos', 'eine Korrekturrunde', 'in 3–5 Werktagen fertig'],
+        },
+        {
+          name: 'Klick-Prototyp App',
+          price: '490 €',
+          unit: 'einmalig',
+          highlight: true,
+          features: ['App oder Web-App mit 5–8 Screens', 'auf dem eigenen Handy testen', 'ideal, um Team und Kunden zu fragen', 'Grundlage für Angebot & Förderantrag'],
+        },
+        {
+          name: 'Funktions-Prototyp',
+          price: 'ab 1.490 €',
+          unit: 'einmalig',
+          features: ['ein echter Ablauf mit echten Daten', 'z. B. Auftragszettel oder Zeiterfassung', '4 Wochen im Betrieb testen', 'danach ausbauen oder lassen'],
+        },
+        {
+          name: 'KI-Prototyp',
+          price: '690 €',
+          unit: 'einmalig',
+          features: ['KI-Assistent mit Ihren Dokumenten', 'läuft 4 Wochen zum Ausprobieren', 'auf Wunsch lokal, Daten bleiben im Haus', 'ehrliche Auswertung danach'],
+        },
+      ],
+      note: 'Wird aus dem Prototyp ein Projekt, rechne ich den Preis voll an. Sie gehen also kein Risiko ein.',
+    },
+    {
+      id: 'erechnung',
+      label: 'E-Rechnung',
+      plans: [
+        {
+          name: 'E-Rechnung-Check',
+          price: '190 €',
+          unit: 'einmalig',
+          features: ['Ab wann gilt die Pflicht für Sie?', 'Prüfung Ihrer Rechnungssoftware', 'klarer Fahrplan zur Umstellung', 'vor Ort oder online, ca. 1,5 Std.'],
+        },
+        {
+          name: 'E-Rechnung einrichten',
+          price: 'ab 490 €',
+          unit: 'einmalig',
+          highlight: true,
+          features: ['Empfang: Postfach, Prüfung, Ablage', 'Versand als XRechnung oder ZUGFeRD', 'Anbindung an Steuerbüro (z. B. DATEV)', 'Testrechnung & Einweisung fürs Team'],
+        },
+        {
+          name: 'E-Rechnung in Ihre Software',
+          price: 'ab 1.200 €',
+          unit: 'einmalig',
+          features: ['E-Rechnung direkt aus Ihrer Web-App', 'z. B. aus dem digitalen Auftragszettel', 'automatisch prüfen und weiterleiten', 'auf Wunsch mit lokaler KI für Altbelege'],
+        },
+      ],
+      note: 'Seit 2025 müssen alle Betriebe E-Rechnungen empfangen können. Ab 1.1.2027 müssen Betriebe mit mehr als 800.000 € Vorjahresumsatz E-Rechnungen schreiben, ab 1.1.2028 alle. Keine Steuerberatung, die steuerliche Seite klären Sie mit Ihrem Steuerbüro.',
     },
     {
       id: 'ki',
@@ -309,6 +367,14 @@ export const faq = [
     a: 'Seit dem 28. Juni 2025 gilt das Barrierefreiheitsstärkungsgesetz. Betroffen sind vor allem Angebote, über die Verbraucher online etwas abschließen, z. B. Online-Shops, Vorbestellungen oder Online-Terminbuchungen. Reine Informationsseiten sind meist nicht betroffen, Kleinstunternehmen mit Dienstleistungen sind ausgenommen. Ich prüfe gern, ob Ihre Seite betroffen ist (Check 390 €).',
   },
   {
+    q: 'Was bringt mir ein Prototyp?',
+    a: 'Sie sehen und testen Ihre Idee, bevor Sie viel Geld ausgeben: als klickbaren Entwurf auf dem Handy oder sogar mit echten Daten im Betrieb. Ein Website-Entwurf kostet 149 €, ein App-Prototyp 490 €. Wird daraus ein Projekt, rechne ich den Preis voll an.',
+  },
+  {
+    q: 'Muss mein Betrieb E-Rechnungen schreiben?',
+    a: 'Empfangen können müssen alle Betriebe E-Rechnungen schon seit dem 1. Januar 2025. Schreiben müssen sie ab dem 1. Januar 2027 alle Betriebe mit mehr als 800.000 € Umsatz im Vorjahr, ab dem 1. Januar 2028 alle übrigen. Eine PDF per E-Mail ist keine E-Rechnung, gefragt sind Formate wie XRechnung oder ZUGFeRD. Ich prüfe Ihre Software, richte Empfang und Versand ein und binde Ihr Steuerbüro an. Die steuerliche Beratung bleibt bei Ihrem Steuerbüro.',
+  },
+  {
     q: 'Arbeiten Sie nur im Allgäu?',
     a: 'Am liebsten persönlich in Kempten und im Allgäu. Vieles lässt sich aber genauso gut per Video und Telefon erledigen, deshalb arbeite ich auch mit Betrieben außerhalb der Region.',
   },
@@ -352,9 +418,10 @@ export const calculator = {
     { id: 'api', label: 'Anbindung an bestehende Software', price: 1800 },
     { id: 'offline', label: 'Funktioniert auch offline', price: 1200 },
     { id: 'pdf', label: 'PDF-Export / Unterschrift', price: 600 },
+    { id: 'erechnung', label: 'E-Rechnung (XRechnung / ZUGFeRD)', price: 900 },
   ],
   appLevels: [
-    { id: 'proto', label: 'Klickbarer Prototyp', hint: 'Idee testen, 5–10 Screens', price: 990 },
+    { id: 'proto', label: 'Klickbarer Prototyp', hint: 'Idee testen, 5–8 Screens', price: 490 },
     { id: 'start', label: 'App Start', hint: 'iOS & Android, ohne Server', price: 7900 },
     { id: 'backend', label: 'App mit Backend', hint: 'Konten, Server, Admin', price: 14900 },
   ],
@@ -474,6 +541,8 @@ export const offerOptions = {
   portal: { icon: 'users', title: 'Kundenportal', text: 'Kunden sehen Status, Termine und Dokumente online. Weniger Rückfragen, mehr Vertrauen.', price: 'ab 6.900 €' },
   ai: { icon: 'brain', title: 'KI im Betrieb', text: 'Vom Workshop fürs Team bis zur lokalen KI, bei der Ihre Daten im Haus bleiben.', price: 'ab 590 €' },
   a11y: { icon: 'users', title: 'Barrierefreie Website', text: 'Prüfung und Umsetzung nach WCAG 2.1, damit alle Menschen Ihre Seite nutzen können und Sie rechtlich auf der sicheren Seite sind.', price: 'Check 390 € · Umsetzung ab + 490 €' },
+  erechnung: { icon: 'receipt', title: 'E-Rechnung', text: 'E-Rechnungen sicher empfangen und als XRechnung oder ZUGFeRD schreiben, passend zu Ihrer Software und Ihrem Steuerbüro.', price: 'Check 190 € · Einrichtung ab 490 €' },
+  proto: { icon: 'compass', title: 'Erst testen: Prototyp', text: 'Ihre Idee als klickbarer Prototyp, bevor Sie viel Geld ausgeben. Wird daraus ein Projekt, wird der Preis voll angerechnet.', price: 'ab 149 €' },
   care: { icon: 'shield', title: 'Betreuung & Sicherheit', text: 'Updates, Backups, Überwachung und kleine Änderungen zum festen Monatspreis.', price: 'ab 29 € / Monat' },
 }
 
@@ -492,6 +561,7 @@ export const digitalCheck = {
     { id: 'orders', q: 'Können Kunden online bestellen oder vorbestellen?', gap: 'shop', optional: true },
     { id: 'jobs', q: 'Laufen Aufträge, Fotos und Unterschriften digital statt auf Papier?', gap: 'jobs' },
     { id: 'time', q: 'Werden Arbeitszeiten digital erfasst?', gap: 'jobs' },
+    { id: 'erechnung', q: 'Können Sie E-Rechnungen (XRechnung, ZUGFeRD) empfangen und selbst schreiben?', gap: 'erechnung' },
     { id: 'ai', q: 'Nutzt Ihr Betrieb KI, mit klaren Regeln zum Datenschutz?', gap: 'ai' },
     { id: 'care', q: 'Werden Website und Daten regelmäßig gesichert und aktualisiert?', gap: 'care' },
     { id: 'a11y', q: 'Ist Ihre Website barrierefrei, z. B. für Menschen mit Sehbehinderung?', gap: 'a11y' },
@@ -504,6 +574,8 @@ export const digitalCheck = {
     { id: 'jobs', label: 'Digitale Auftragszettel & Zeiterfassung' },
     { id: 'portal', label: 'Kundenportal' },
     { id: 'ai', label: 'KI im Betrieb' },
+    { id: 'erechnung', label: 'E-Rechnung einführen' },
+    { id: 'proto', label: 'Erst einmal einen günstigen Prototyp' },
     { id: 'a11y', label: 'Barrierefreie Website' },
     { id: 'unsure', label: 'Weiß ich noch nicht' },
   ],
@@ -514,4 +586,11 @@ export const bfsgInfo = {
   title: 'Barrierefreiheit: seit Juni 2025 für viele Online-Angebote Pflicht',
   text: 'Seit dem 28. Juni 2025 gilt das Barrierefreiheitsstärkungsgesetz (BFSG). Wer Verbrauchern online etwas anbietet, etwa einen Online-Shop, eine Vorbestellung oder eine Online-Terminbuchung, muss diese Angebote barrierefrei gestalten. Reine Informationsseiten sind meist nicht betroffen, Kleinstunternehmen (unter 10 Beschäftigte und höchstens 2 Mio. € Jahresumsatz) sind bei Dienstleistungen ausgenommen. Eine barrierefreie Seite lohnt sich trotzdem: Sie ist für alle leichter zu bedienen und wird von Google besser verstanden.',
   note: 'Keine Rechtsberatung. Ob Ihr Angebot betroffen ist, hängt vom Einzelfall ab.',
+}
+
+// ===== E-Rechnung – Kurzinfo =====
+export const eInvoiceInfo = {
+  title: 'E-Rechnung: ab 2027 Pflicht für größere, ab 2028 für alle Betriebe',
+  text: 'Empfangen müssen alle Betriebe E-Rechnungen schon seit 2025. Ab dem 1. Januar 2027 müssen Betriebe mit mehr als 800.000 € Vorjahresumsatz Rechnungen an andere Unternehmen als E-Rechnung schreiben (XRechnung oder ZUGFeRD), ab dem 1. Januar 2028 alle. Eine PDF per E-Mail reicht dann nicht mehr. Ich prüfe Ihre Software und richte alles ein, Check ab 190 €.',
+  note: 'Keine Steuerberatung.',
 }

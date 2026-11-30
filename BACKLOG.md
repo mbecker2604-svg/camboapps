@@ -12,6 +12,10 @@
 
 ## Erledigt
 
+- **Prototypen & E-Rechnung** (30.11.2026): neue Preis-Kategorien „Prototypen“ (ab 149 €, voll anrechenbar) und „E-Rechnung“ (Check 190 €, Einrichtung ab 490 €), in Leistungen, Infobox, Digital-Check, Preisrechner und FAQ. App-Prototyp 990 € → 490 €.
+- **Schreinerei-Demo neu** (30.11.2026): Schwarz & Gold, realistischere Räume (Küche mit Oberschränken, Schwebetreppe, Wohnwand, Esstisch).
+- **Logo vereinfacht** (30.11.2026): Gipfel-Linie mit orangefarbenem Punkt, auch als Favicon und App-Icon.
+- **Vor dem Release** (30.11.2026): dunkles Design ist jetzt Standard, Schreinerei-Demo auch im Dunkelmodus, Hero-Text kontrastreicher, Kontaktformular bietet ohne PHP-Server (lokal) „Mit E-Mail-Programm senden“ an.
 - **Beispiel-Website ausgebaut** (30.11.2026): Schreinerei-Demo als Mini-Website mit 5 Bereichen, klickbaren Leistungen (Küchen, Treppen, Innenausbau, Möbel), Referenz-Galerie mit Filter und Großansicht, Über uns, funktionierendem Demo-Formular, Anruf-Knopf, Zurück-Knopf & Adresszeile, Handy-Menü.
 - **Digital-Check** (30.11.2026): Selbsttest in 4 Schritten (Branche & Größe, 10 Fragen zum Ist-Zustand, Wünsche, Ergebnis) mit Prozentwert, Empfehlungen inkl. Preisen, Branchenideen, Hinweisen zu BFSG und Förderung; Ergebnis landet im Kontaktformular. Startseite + `/digital-check/`.
 - **Branchenideen** (30.11.2026): im Abschnitt „Für Handwerksbetriebe“ umschaltbar für Elektro, Sanitär & Heizung, Schreiner, Maler, Dachdecker & Zimmerer, Kfz, Bäckerei & Metzgerei, Friseur & Kosmetik.

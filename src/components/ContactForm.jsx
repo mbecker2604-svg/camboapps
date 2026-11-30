@@ -14,6 +14,8 @@ export default function ContactForm() {
   const [topic, setTopic] = useState(topics[0])
   const [startOffer, setStartOffer] = useState(false)
   const [errorText, setErrorText] = useState('')
+  const [noServer, setNoServer] = useState(false) // kein PHP erreichbar (lokal / statisches Hosting)
+  const lastData = useRef(null)
   const started = useRef(0)
   const formRef = useRef(null)
 
@@ -45,6 +47,7 @@ export default function ContactForm() {
       mailtoFallback(data)
       return
     }
+    lastData.current = data
     setStatus('sending')
     try {
       const res = await fetch('/kontakt.php', { method: 'POST', body: data, headers: { Accept: 'application/json' } })
@@ -53,11 +56,18 @@ export default function ContactForm() {
         setStatus('ok')
         e.target.reset?.()
         setMessage('')
+      } else if (!json) {
+        // Antwort ist kein JSON → kontakt.php läuft hier nicht (kein PHP, z. B. npm run dev/preview)
+        setNoServer(true)
+        setErrorText('Das Formular kann hier gerade nicht direkt senden.')
+        setStatus('error')
       } else {
-        setErrorText(json?.error || 'Die Nachricht konnte nicht gesendet werden.')
+        setNoServer(false)
+        setErrorText(json.error || 'Die Nachricht konnte nicht gesendet werden.')
         setStatus('error')
       }
     } catch {
+      setNoServer(true)
       setErrorText('Das Formular ist hier gerade nicht erreichbar.')
       setStatus('error')
     }
@@ -163,9 +173,14 @@ export default function ContactForm() {
                 <a href={href('/datenschutz/')}>Datenschutzerklärung</a>.
               </p>
               {status === 'error' && (
-                <p className="form-error" role="alert">
-                  {errorText} Sie können mir auch direkt schreiben: <a href={`mailto:${contact.email}`}>{contact.email}</a>
-                </p>
+                <div className="form-error" role="alert">
+                  <p>
+                    {errorText} {noServer ? 'Sie können Ihre Nachricht aber mit einem Klick über Ihr E-Mail-Programm senden.' : 'Bitte versuchen Sie es erneut oder schreiben Sie mir direkt.'}
+                  </p>
+                  <button type="button" className="btn btn-small" onClick={() => lastData.current && mailtoFallback(lastData.current)}>
+                    <Icon name="mail" size={16} /> Mit E-Mail-Programm senden
+                  </button>
+                </div>
               )}
               <button className="btn btn-large form-submit" type="submit" disabled={status === 'sending'}>
                 {status === 'sending' ? 'Wird gesendet …' : 'Nachricht senden'} <Icon name="arrow" size={18} />

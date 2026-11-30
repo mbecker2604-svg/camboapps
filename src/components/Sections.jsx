@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import Icon from './Icon.jsx'
 import { LogoMark } from './Logo.jsx'
 import { Portrait } from './AboutPage.jsx'
-import { services, apps, steps, contact, tradeUseCases, pricing, launchOffer, industries, offerOptions, bfsgInfo } from '../content.js'
+import { services, apps, steps, contact, tradeUseCases, pricing, launchOffer, industries, offerOptions, bfsgInfo, eInvoiceInfo } from '../content.js'
 import { href } from '../router.js'
 import { prefillContact } from '../prefill.js'
 
@@ -111,6 +111,12 @@ export function Trade() {
             <p>
               <strong>{bfsgInfo.title}:</strong> {bfsgInfo.text}{' '}
               <a href={href('/wissen/barrierefreiheit-bfsg/')}>Mehr dazu</a>. <em>{bfsgInfo.note}</em>
+            </p>
+          </div>
+          <div className="funding funding-einv reveal">
+            <div className="funding-badge">E-Rechnung</div>
+            <p>
+              <strong>{eInvoiceInfo.title}:</strong> {eInvoiceInfo.text} <em>{eInvoiceInfo.note}</em>
             </p>
           </div>
         </div>

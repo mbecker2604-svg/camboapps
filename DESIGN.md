@@ -7,11 +7,8 @@
 
 ## Logo
 
-- **Bergkette** der Allgäuer Alpen mit Schneekappen
-- Der **Grat ist ein Netzwerk**: Linien und Knotenpunkte, der Gipfel leuchtet im Alpenglühen-Orange
-- **Doppeltürme der Basilika St. Lorenz** (Kempten) im Vordergrund
-- **Iller** als Welle am unteren Rand
-- **Pixel-Sterne** am Himmel als digitales Detail
+- **Vereinfachte Bildmarke** (30.11.2026): ein Allgäuer Gipfel als türkise Linie auf Enzianblau, orangefarbener Punkt auf dem höchsten Gipfel. Bleibt auch als kleines Icon (Favicon, App-Icon) gut erkennbar.
+- Die frühere, detaillierte Version (Bergkette, Basilika St. Lorenz, Iller, Sterne) steckt noch im Vorschaubild `og-image.png`.
 - Wortmarke: **cambo**apps · ALLGÄU (Gletscher-Türkis für „apps“)
 
 ## Farben
@@ -27,8 +24,10 @@
 
 ## Hell und dunkel
 
-- **Standard ist das helle Design**: Morgenhimmel über den Bergen, Enzianblau-Verlauf, dunkler Text auf hellem Grund.
-- Über den Mond-/Sonnen-Knopf oben rechts lässt sich das **dunkle Design** (Nachthimmel mit Sternen) einschalten. Die Wahl merkt sich der Browser.
+- **Standard ist das dunkle Design**: Nachthimmel mit Sternen über den Bergen.
+- Über den Sonnen-/Mond-Knopf oben rechts lässt sich das **helle Design** (Morgenhimmel, Enzianblau-Verlauf) einschalten. Nur eine bewusste Wahl merkt sich der Browser (`cambo-theme-choice`).
+- Die Schreinerei-Demo unter „Beispiele“ ist **Schwarz & Gold** und folgt dem hellen/dunklen Design (Variablen `--ws-*` und `--illu-*` an `.browser`). Die Bilder sind gezeichnete Räume (SVG) mit Licht, Schatten, Holzmaserung und LED-Leisten.
+- Der Einleitungstext im Hero hat eine eigene Farbe (`--hero-lead`) und einen leichten Schatten, damit er sich vom Hintergrund abhebt.
 - Alle Farben pro Design stehen als Variablen oben in `src/styles.css`.
 
 ## Schrift

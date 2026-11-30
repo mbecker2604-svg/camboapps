@@ -16,12 +16,12 @@ import { currentLocation, navigate, parse, isFileMode } from './router.js'
 import { findPage, SITE } from './seo.js'
 import { articles } from './articles.js'
 
-// Helles Design ist Standard; die Wahl wird im Browser gemerkt.
+// Dunkles Design ist Standard; die Wahl wird im Browser gemerkt.
 function readTheme() {
   try {
-    return localStorage.getItem('cambo-theme') === 'dark' ? 'dark' : 'light'
+    return localStorage.getItem('cambo-theme-choice') === 'light' ? 'light' : 'dark'
   } catch {
-    return 'light'
+    return 'dark'
   }
 }
 
@@ -95,12 +95,19 @@ export default function App({ initialPath }) {
   useEffect(() => {
     document.documentElement.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0B1426' : '#F6F8FC')
-    try {
-      localStorage.setItem('cambo-theme', theme)
-    } catch {
-      /* z. B. privater Modus – dann eben ohne Merken */
-    }
   }, [theme])
+
+  // Nur eine bewusste Wahl über den Knopf wird gemerkt
+  const toggleTheme = () =>
+    setTheme((t) => {
+      const next = t === 'dark' ? 'light' : 'dark'
+      try {
+        localStorage.setItem('cambo-theme-choice', next)
+      } catch {
+        /* z. B. privater Modus – dann eben ohne Merken */
+      }
+      return next
+    })
 
   // Navigation: Zurück-Knopf, Hash-Wechsel (Vorschau) und interne Links ohne Neuladen
   useEffect(() => {
@@ -149,7 +156,7 @@ export default function App({ initialPath }) {
 
   return (
     <>
-      <Header theme={theme} onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))} />
+      <Header theme={theme} onToggleTheme={toggleTheme} />
       <Page path={route.path} />
       <Footer />
     </>

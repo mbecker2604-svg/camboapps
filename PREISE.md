@@ -70,11 +70,34 @@ Handwerk Standard + Betreuung Basis für **99 €/Monat**, Mindestlaufzeit 24 Mo
 
 | Paket | Inhalt | Preis |
 | --- | --- | --- |
-| **Klickbarer Prototyp** | Idee testen, bevor entwickelt wird (ca. 5–10 Screens) | ab **990 €** |
+| **Klickbarer Prototyp** | Idee testen, bevor entwickelt wird (ca. 5–8 Screens) | **490 €** |
 | **App Start** ⭐ | einfache App für iOS **und** Android (Cross-Platform), Veröffentlichung in den Stores | ab **7.900 €** |
 | **App mit Backend** | Nutzerkonten, Server, Push-Nachrichten, Admin-Oberfläche | ab **14.900 €** |
 
 Store-Gebühren (Apple jährlich, Google einmalig) zahlt der Kunde direkt an die Anbieter.
+
+## 3a. Prototypen – erst testen, dann entscheiden
+
+Wird aus dem Prototyp ein Projekt, wird der Preis **voll angerechnet**.
+
+| Paket | Inhalt | Preis |
+| --- | --- | --- |
+| **Website-Entwurf** | Startseite als klickbarer Entwurf mit Logo, Farben, Fotos, eine Korrekturrunde, 3–5 Werktage | **149 €** |
+| **Klick-Prototyp App** ⭐ | App oder Web-App mit 5–8 Screens, auf dem eigenen Handy testen | **490 €** |
+| **Funktions-Prototyp** | ein echter Ablauf mit echten Daten (z. B. Auftragszettel), 4 Wochen im Betrieb testen | ab **1.490 €** |
+| **KI-Prototyp** | KI-Assistent mit eigenen Dokumenten, 4 Wochen zum Ausprobieren, auf Wunsch lokal | **690 €** |
+
+## 3b. E-Rechnung
+
+Seit 1.1.2025 müssen alle Betriebe E-Rechnungen empfangen können. Ab 1.1.2027 müssen Betriebe mit mehr als 800.000 € Vorjahresumsatz E-Rechnungen (XRechnung/ZUGFeRD) an andere Unternehmen schreiben, ab 1.1.2028 alle. Keine Steuerberatung.
+
+| Paket | Inhalt | Preis |
+| --- | --- | --- |
+| **E-Rechnung-Check** | Ab wann gilt die Pflicht? Software prüfen, Fahrplan, ca. 1,5 Std. | **190 €** |
+| **E-Rechnung einrichten** ⭐ | Empfang (Postfach, Prüfung, Ablage), Versand als XRechnung/ZUGFeRD, Anbindung Steuerbüro (z. B. DATEV), Testrechnung, Einweisung | ab **490 €** |
+| **E-Rechnung in Ihre Software** | E-Rechnung direkt aus eigener Web-App (z. B. Auftragszettel), automatisch prüfen und weiterleiten | ab **1.200 €** |
+
+Im Preisrechner: E-Rechnung als Zusatz für Web-Apps **+ 900 €**.
 
 ## 4. KI-Beratung & lokale KI
 
