@@ -62,7 +62,7 @@ if (preg_match_all('~https?://~i', $nachricht) > 5) {
 $text  = "Neue Anfrage über das Kontaktformular\n";
 $text .= "=====================================\n\n";
 $text .= "Name:        $name\n";
-$text .= "Betrieb:     " . ($firma !== '' ? $firma : '–') . "\n";
+$text .= "Firma:       " . ($firma !== '' ? $firma : '–') . "\n";
 $text .= "E-Mail:      $email\n";
 $text .= "Telefon:     " . ($telefon !== '' ? $telefon : '–') . "\n";
 $text .= "Thema:       $thema\n";

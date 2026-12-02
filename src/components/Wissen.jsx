@@ -25,8 +25,8 @@ export function WissenTeaser() {
       <div className="container">
         <div className="section-head reveal">
           <p className="eyebrow">Wissen</p>
-          <h2>Fachartikel für Betriebe</h2>
-          <p className="section-lead">Kurz, verständlich und ohne Werbesprech: was KI, Webseiten und Förderung für kleine Betriebe bedeuten.</p>
+          <h2>Fachartikel für kleine Unternehmen</h2>
+          <p className="section-lead">Kurz, verständlich und ohne Werbesprech: was KI, Webseiten und Förderung für Selbstständige und kleine Unternehmen bedeuten.</p>
         </div>
         <div className="articles">
           {articles.slice(0, 3).map((a, i) => (
@@ -50,7 +50,7 @@ export function WissenPage() {
         <div className="section-head">
           <p className="eyebrow hero-in">Wissen</p>
           <h1 className="hero-in" style={{ animationDelay: '.1s' }}>
-            Fachartikel für Handwerk und Mittelstand
+            Fachartikel für Selbstständige und kleine Unternehmen
           </h1>
           <p className="section-lead hero-in" style={{ animationDelay: '.2s' }}>
             Praxiswissen zu KI, Webseiten, Apps und Förderung, verständlich erklärt von {about.title}.
@@ -101,7 +101,7 @@ export function ArticlePage({ slug }) {
           )
         )}
         <div className="article-cta">
-          <h2>Fragen zu Ihrem Betrieb?</h2>
+          <h2>Fragen zu Ihrem Vorhaben?</h2>
           <p>Im kostenlosen Erstgespräch (30 Minuten) schauen wir gemeinsam, was sich bei Ihnen lohnt.</p>
           <a className="btn" href={href('/#kontakt')}>
             Erstgespräch anfragen <Icon name="arrow" size={18} />

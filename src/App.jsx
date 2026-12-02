@@ -5,7 +5,8 @@ import { Services, Trade, Pricing, Process, About } from './components/Sections.
 import Calculator from './components/Calculator.jsx'
 import Faq from './components/Faq.jsx'
 import Showcase from './components/Showcase.jsx'
-import DigitalCheck from './components/DigitalCheck.jsx'
+// Digital-Check vorerst ausgeblendet (Seite war überfrachtet). Zum Wiedereinschalten: Import, <DigitalCheck /> und Route zurückholen.
+// import DigitalCheck from './components/DigitalCheck.jsx'
 import ContactForm from './components/ContactForm.jsx'
 import { WissenTeaser, WissenPage, ArticlePage, NotFound } from './components/Wissen.jsx'
 import Footer from './components/Footer.jsx'
@@ -32,7 +33,6 @@ function Page({ path }) {
         <Hero />
         <Services />
         <Trade />
-        <DigitalCheck />
         <Showcase />
         <Process />
         <Pricing />
@@ -47,13 +47,6 @@ function Page({ path }) {
     return (
       <main className="page page-calc">
         <Calculator />
-        <ContactForm />
-      </main>
-    )
-  if (path === '/digital-check/')
-    return (
-      <main className="page page-calc">
-        <DigitalCheck page />
         <ContactForm />
       </main>
     )

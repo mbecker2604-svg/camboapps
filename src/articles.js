@@ -5,7 +5,7 @@
 export const articles = [
   {
     slug: 'barrierefreiheit-bfsg',
-    title: 'Barrierefreie Website: Was das BFSG für Handwerksbetriebe bedeutet',
+    title: 'Barrierefreie Website: Was das BFSG für kleine Unternehmen bedeutet',
     description:
       'Seit Juni 2025 gilt das Barrierefreiheitsstärkungsgesetz. Wer betroffen ist, welche Ausnahmen es gibt und was eine barrierefreie Website ausmacht.',
     date: '2026-11-30',
@@ -32,7 +32,7 @@ export const articles = [
       },
       { h2: 'Ausnahme für Kleinstunternehmen' },
       {
-        p: 'Kleinstunternehmen, die Dienstleistungen anbieten, sind vom BFSG ausgenommen. Als Kleinstunternehmen gilt, wer weniger als 10 Personen beschäftigt und höchstens 2 Mio. Euro Jahresumsatz oder Bilanzsumme hat. Viele kleine Handwerksbetriebe fallen darunter. Wer wächst oder ohnehin neu baut, sollte Barrierefreiheit aber gleich mitdenken.',
+        p: 'Kleinstunternehmen, die Dienstleistungen anbieten, sind vom BFSG ausgenommen. Als Kleinstunternehmen gilt, wer weniger als 10 Personen beschäftigt und höchstens 2 Mio. Euro Jahresumsatz oder Bilanzsumme hat. Viele Selbstständige und kleine Unternehmen fallen darunter. Wer wächst oder ohnehin neu baut, sollte Barrierefreiheit aber gleich mitdenken.',
       },
       { h2: 'Was macht eine Website barrierefrei?' },
       {
@@ -57,39 +57,39 @@ export const articles = [
     ],
   },
   {
-    slug: 'ki-im-handwerk',
-    title: 'KI im Handwerk: Was heute schon sinnvoll ist und was nicht',
+    slug: 'ki-fuer-kleine-unternehmen',
+    title: 'KI für Selbstständige und kleine Unternehmen: Was heute schon sinnvoll ist',
     description:
-      'Wo künstliche Intelligenz Handwerksbetrieben heute wirklich Arbeit abnimmt, wo die Grenzen liegen und wie man klein und sicher anfängt.',
+      'Wo künstliche Intelligenz Selbstständigen und kleinen Teams heute wirklich Arbeit abnimmt, wo die Grenzen liegen und wie man klein und sicher anfängt.',
     date: '2026-11-30',
     readingTime: 5,
     tag: 'KI',
     blocks: [
       {
-        p: 'Künstliche Intelligenz ist in aller Munde. Für viele Handwerksbetriebe bleibt die Frage aber offen: Was bringt mir das konkret, zwischen Baustelle, Büro und Kundentelefon? Die ehrliche Antwort: Nicht alles, was möglich ist, lohnt sich. Aber einiges spart schon heute spürbar Zeit.',
+        p: 'Künstliche Intelligenz ist in aller Munde. Für viele Selbstständige und kleine Unternehmen bleibt die Frage aber offen: Was bringt mir das konkret, zwischen Kundenterminen, Büro und Telefon? Die ehrliche Antwort: Nicht alles, was möglich ist, lohnt sich. Aber einiges spart schon heute spürbar Zeit.',
       },
       { h2: 'Wo KI heute wirklich hilft' },
       {
         ul: [
-          'Texte im Büro: Angebotstexte, Antworten auf Kundenanfragen, Stellenanzeigen oder Beiträge für die Website. Die KI liefert einen Entwurf, Sie prüfen und passen an.',
-          'Wissen schnell finden: Wo stand noch mal der Einbauhinweis? Was steht in der Preisliste des Großhändlers? Ein KI-Assistent, der Ihre eigenen Dokumente kennt, beantwortet solche Fragen in Sekunden.',
-          'Protokolle und Berichte: Aus Stichpunkten oder einer Sprachnotiz von der Baustelle wird ein sauberes Aufmaß- oder Abnahmeprotokoll.',
-          'Zusammenfassen: Lange E-Mails, Ausschreibungen oder Normen in kurzen Punkten. Ideal, um schnell zu entscheiden, ob sich ein Auftrag lohnt.',
+          'Texte im Büro: Angebotstexte, Antworten auf Kundenanfragen, Newsletter oder Beiträge für Website und Social Media. Die KI liefert einen Entwurf, Sie prüfen und passen an.',
+          'Wissen schnell finden: Was steht in meinen Unterlagen zu diesem Kunden? Was stand noch mal in der Preisliste des Lieferanten? Ein KI-Assistent, der Ihre eigenen Dokumente kennt, beantwortet solche Fragen in Sekunden.',
+          'Protokolle und Berichte: Aus Stichpunkten oder einer Sprachnotiz nach dem Termin wird ein sauberes Gesprächs- oder Abnahmeprotokoll.',
+          'Zusammenfassen: Lange E-Mails, Ausschreibungen oder Verträge in kurzen Punkten. Ideal, um schnell zu entscheiden, ob sich ein Auftrag lohnt.',
         ],
       },
       { h2: 'Wo Vorsicht geboten ist' },
       {
-        p: 'Sprachmodelle klingen immer überzeugend, auch wenn sie falsch liegen. Für Preise, Mengen, Statik oder rechtliche Fragen gilt deshalb: Die KI darf einen Entwurf machen, die Verantwortung bleibt beim Menschen. Zahlen sollten immer aus Ihrer Kalkulation kommen, nie aus der KI.',
+        p: 'Sprachmodelle klingen immer überzeugend, auch wenn sie falsch liegen. Für Preise, Mengen, Fachfragen oder rechtliche Themen gilt deshalb: Die KI darf einen Entwurf machen, die Verantwortung bleibt beim Menschen. Zahlen sollten immer aus Ihrer Kalkulation kommen, nie aus der KI.',
       },
       {
-        p: 'Der zweite Punkt ist der Datenschutz. Wer Kundendaten, Adressen oder Angebote in einen kostenlosen Online-Chatbot kopiert, gibt diese Daten an einen Dienst weiter, oft außerhalb der EU. Das ist für viele Betriebe ein No-Go.',
+        p: 'Der zweite Punkt ist der Datenschutz. Wer Kundendaten, Adressen oder Angebote in einen kostenlosen Online-Chatbot kopiert, gibt diese Daten an einen Dienst weiter, oft außerhalb der EU. Das ist für viele Unternehmen ein No-Go.',
       },
       { h2: 'Klein anfangen: drei Schritte' },
       {
         ul: [
           'Einen konkreten Ablauf wählen, der regelmäßig Zeit frisst, zum Beispiel das Beantworten von Anfragen oder das Schreiben von Angebotstexten.',
-          'Ein Werkzeug wählen, das zu Ihren Daten passt: für unkritische Texte ein Cloud-Dienst mit Geschäftsvertrag, für Kunden- und Betriebsdaten eine lokale KI im eigenen Haus.',
-          'Das Team mitnehmen: Eine kurze Schulung mit echten Beispielen aus Ihrem Betrieb nimmt die Scheu und zeigt die Grenzen.',
+          'Ein Werkzeug wählen, das zu Ihren Daten passt: für unkritische Texte ein Cloud-Dienst mit Geschäftsvertrag, für Kunden- und Firmendaten eine lokale KI im eigenen Haus.',
+          'Mit echten Beispielen üben: Eine kurze Schulung mit Fällen aus Ihrem Alltag nimmt die Scheu und zeigt die Grenzen, allein oder mit dem Team.',
         ],
       },
       {
@@ -98,8 +98,8 @@ export const articles = [
     ],
   },
   {
-    slug: 'lokale-ki-im-betrieb',
-    title: 'Lokale KI im Betrieb: Wie sie funktioniert und was sie kostet',
+    slug: 'lokale-ki',
+    title: 'Lokale KI: Wie sie funktioniert und was sie kostet',
     description:
       'Eine KI, bei der die Daten im eigenen Haus bleiben: Was eine lokale KI ist, welche Hardware man braucht, was sie kostet und für wen sie sich lohnt.',
     date: '2026-11-30',
@@ -137,28 +137,28 @@ export const articles = [
     ],
   },
   {
-    slug: 'handwerker-website-checkliste',
-    title: 'Was eine Handwerker-Website heute können muss: die Checkliste',
+    slug: 'website-checkliste',
+    title: 'Was die Website eines kleinen Unternehmens heute können muss: die Checkliste',
     description:
-      'Gefunden werden, Vertrauen aufbauen, Anfragen bekommen: zehn Punkte, die jede Website eines Handwerksbetriebs erfüllen sollte.',
+      'Gefunden werden, Vertrauen aufbauen, Anfragen bekommen: zehn Punkte, die jede Website von Selbstständigen und kleinen Unternehmen erfüllen sollte.',
     date: '2026-11-30',
     readingTime: 4,
     tag: 'Webseiten',
     blocks: [
       {
-        p: 'Die meisten Kunden suchen ihren Handwerker heute zuerst im Internet, und meistens auf dem Handy. Eine gute Website muss deshalb nicht groß oder teuer sein. Sie muss aber ein paar Dinge zuverlässig können.',
+        p: 'Die meisten Kunden suchen heute zuerst im Internet, ob nach Coachin, Physiotherapeut oder Handwerker, und meistens auf dem Handy. Eine gute Website muss deshalb nicht groß oder teuer sein. Sie muss aber ein paar Dinge zuverlässig können.',
       },
       { h2: 'Die zehn wichtigsten Punkte' },
       {
         ul: [
           'Auf dem Handy perfekt lesbar: große Schrift, klare Knöpfe, schnelle Ladezeit.',
-          'Sofort erkennbar, was Sie machen und wo: „Elektriker in Kempten“ gehört in die erste Zeile, nicht nur ins Logo.',
+          'Sofort erkennbar, was Sie machen und wo: „Physiotherapie in Kempten“ gehört in die erste Zeile, nicht nur ins Logo.',
           'Telefonnummer mit einem Tipp anrufbar, dazu E-Mail oder Kontaktformular.',
-          'Leistungen in einfachen Worten, gern mit Fotos echter Arbeiten.',
+          'Leistungen und Preise in einfachen Worten, gern mit Fotos echter Arbeiten.',
           'Referenzen und Bewertungen: nichts schafft mehr Vertrauen als zufriedene Kunden aus der Region.',
           'Einzugsgebiet nennen: Welche Orte bedienen Sie? Das hilft auch bei Google.',
           'Google-Unternehmensprofil mit Öffnungszeiten, Fotos und Link zur Website.',
-          'Seite für Stellenanzeigen: Fachkräfte suchen ebenfalls online.',
+          'Ein Foto von Ihnen: Gerade bei Selbstständigen entscheiden Kunden auch nach Sympathie.',
           'Vollständiges Impressum und Datenschutzerklärung, ohne unnötige Cookies und Tracker.',
           'Jemand, der sich kümmert: Updates, Backups und kleine Änderungen, damit die Seite aktuell bleibt.',
         ],
@@ -168,13 +168,13 @@ export const articles = [
         p: 'Aufwändige Animationen, Bildergalerien mit hunderten Fotos oder ein Blog, der nach drei Beiträgen einschläft, bringen meist wenig. Wichtiger ist eine klare, schnelle Seite, die regelmäßig gepflegt wird.',
       },
       {
-        tip: 'Mit dem Preisrechner auf dieser Seite sehen Sie in einer Minute, was eine passende Website für Ihren Betrieb ungefähr kostet.',
+        tip: 'Mit dem Preisrechner auf dieser Seite sehen Sie in einer Minute, was eine passende Website ungefähr kostet. Wer schnell und günstig starten will: Das Paket „Website Start“ gibt es ab 299 €, fertig in drei Werktagen.',
       },
     ],
   },
   {
     slug: 'digitalbonus-bayern',
-    title: 'Digitalbonus.Bayern: So nutzen kleine Betriebe die Förderung',
+    title: 'Digitalbonus.Bayern: So nutzen kleine Unternehmen die Förderung',
     description:
       'Bis zu 50 % Zuschuss für Digitalisierungsprojekte: Wer den Digitalbonus.Bayern bekommt, was gefördert wird und worauf man beim Antrag achten muss.',
     date: '2026-11-30',
@@ -186,7 +186,7 @@ export const articles = [
       },
       { h2: 'Wer kann die Förderung bekommen?' },
       {
-        p: 'Antragsberechtigt sind kleine Unternehmen der gewerblichen Wirtschaft mit weniger als 50 Mitarbeitenden und höchstens 10 Mio. Euro Jahresumsatz oder Bilanzsumme, mit einer Betriebsstätte in Bayern. Das schließt viele Handwerksbetriebe ein. Freie Berufe sind dagegen ausgeschlossen.',
+        p: 'Antragsberechtigt sind kleine Unternehmen der gewerblichen Wirtschaft mit weniger als 50 Mitarbeitenden und höchstens 10 Mio. Euro Jahresumsatz oder Bilanzsumme, mit einer Betriebsstätte in Bayern. Das schließt viele kleine Unternehmen ein. Freie Berufe sind dagegen ausgeschlossen.',
       },
       { h2: 'Wie viel gibt es?' },
       {

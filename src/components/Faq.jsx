@@ -8,7 +8,7 @@ export default function Faq() {
         <div className="section-head reveal">
           <p className="eyebrow">Häufige Fragen</p>
           <h2>Gut zu wissen</h2>
-          <p className="section-lead">Die Antworten auf das, was Betriebe mich am häufigsten fragen. Ihre Frage ist nicht dabei? Schreiben Sie mir einfach.</p>
+          <p className="section-lead">Die Antworten auf das, was Selbstständige und kleine Unternehmen mich am häufigsten fragen. Ihre Frage ist nicht dabei? Schreiben Sie mir einfach.</p>
         </div>
         <div className="faq reveal">
           {faq.map((f, i) => (

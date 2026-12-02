@@ -1,39 +1,47 @@
 # Veröffentlichen auf camboapps.de
 
-Die Seite ist eine statische Website: Nach `npm run build` liegt alles fertig im Ordner `dist/`. Dieser Ordner wird auf den Webspace hochgeladen. Eine Datenbank oder PHP ist nicht nötig.
+Die Seite ist eine statische Website: Nach `npm run build` liegt alles fertig im Ordner `dist/`. Dieser Ordner wird auf den Webspace hochgeladen. Eine Datenbank ist nicht nötig, PHP nur für das Kontaktformular.
 
-## 1. Hosting wählen
+## 1. Hosting bei netcup (Domain liegt schon dort)
 
-Empfehlung: ein **deutscher Anbieter mit Servern in Deutschland**. Das hält die Datenschutzerklärung einfach und bringt einen AV-Vertrag nach Art. 28 DSGVO gleich mit.
+**Günstigste passende Option: netcup Webhosting 1000** (rund 2 € im Monat, Preis bei Bestellung prüfen). Enthält PHP für das Kontaktformular, E-Mail-Postfächer, kostenlose SSL-Zertifikate, Server in Deutschland und eine .de-Domain. Für diese Website reicht das völlig.
 
-- **Am einfachsten:** dort hosten, wo die Domain camboapps.de registriert ist, falls der Tarif Webspace enthält.
-- Typische Anbieter mit günstigem Webspace: ALL-INKL.COM, IONOS, Strato, netcup, Hetzner.
-- Wichtig: kostenloses SSL-Zertifikat (Let's Encrypt), FTP/SFTP-Zugang, Server in Deutschland.
+Vercel bitte nicht dauerhaft nutzen: Der kostenlose Tarif ist nur für private Projekte erlaubt, und PHP läuft dort nicht.
+
+1. Im netcup Customer Control Panel (CCP) **Webhosting 1000** bestellen.
+2. **Domain zuordnen:** Die vorhandene Domain camboapps.de dem Webhosting zuordnen bzw. als Inklusiv-Domain nutzen. Im Zweifel kurz den netcup-Support fragen, damit die Domain nicht doppelt bezahlt wird. Mit netcup-Nameservern sind danach keine DNS-Änderungen nötig.
+3. Falls früher DNS-Einträge für **Vercel** gesetzt wurden (A-Record 76.76.21.21 o. Ä., CNAME `cname.vercel-dns.com`): im CCP unter Domains → DNS **entfernen** bzw. auf Standard zurücksetzen.
+4. Im **Webhosting Control Panel** (Plesk, aus dem CCP per Auto-Login): SSL/TLS → **Let's Encrypt** für `camboapps.de` und `www.camboapps.de` aktivieren.
+5. **E-Mail:** Postfach `kontakt@camboapps.de` anlegen (optional mit Weiterleitung an camboapps@gmx.de).
+6. **AV-Vertrag** (Auftragsverarbeitung) im CCP abschließen.
 
 ## 2. Kontaktformular einstellen
 
 In `public/kontakt.php` oben:
 
 - `EMPFAENGER`: wohin die Anfragen gehen (aktuell camboapps@gmx.de)
-- `ABSENDER`: eine Adresse **Ihrer Domain**, z. B. kontakt@camboapps.de. Diese im Kundenmenü des Hosters als Postfach oder Weiterleitung anlegen, sonst landen die Mails oft im Spam.
+- `ABSENDER`: kontakt@camboapps.de (das Postfach aus Schritt 1.5)
 
-Das Formular braucht PHP auf dem Webspace (bei allen genannten Anbietern Standard). In der Vorschau und bei `npm run dev` gibt es kein PHP, dort öffnet das Formular stattdessen das E-Mail-Programm.
+In der Vorschau, bei `npm run dev` und auf Vercel gibt es kein PHP, dort bietet das Formular stattdessen das E-Mail-Programm an.
 
 ## 3. Bauen und hochladen
 
 ```bash
-npm install      # einmalig nach diesem Update
 npm run build
 ```
 
-`npm run build` erzeugt in `dist/` für jede Seite fertiges HTML (gut für Google), dazu `sitemap.xml`, `robots.txt` und `404.html`.
+`npm run build` erzeugt in `dist/` für jede Seite fertiges HTML, dazu `sitemap.xml`, `robots.txt` und `404.html`.
 
-Dann den **Inhalt** von `dist/` (nicht den Ordner selbst) per SFTP in das Hauptverzeichnis der Domain laden, z. B. mit FileZilla oder Cyberduck. Wichtig: Auch die versteckte Datei `.htaccess` mit hochladen (in FileZilla: Server → Versteckte Dateien anzeigen). Sie sorgt für HTTPS, die eigene 404-Seite und Caching.
+Hochladen, eine von zwei Varianten:
+
+- **Plesk-Dateimanager (ohne Zusatzprogramm):** Inhalt von `dist/` zippen (im Finder alle Dateien in `dist` markieren, auch `.htaccess` → Rechtsklick → Komprimieren). In Plesk → Dateien → Ordner `httpdocs` öffnen, ZIP hochladen, dort **Entpacken**, ZIP danach löschen.
+- **SFTP mit Cyberduck oder FileZilla:** Zugangsdaten stehen in Plesk unter „FTP-Zugang“ bzw. „SSH/SFTP“. Den **Inhalt** von `dist/` nach `httpdocs` laden.
+
+Wichtig: Die versteckte Datei `.htaccess` muss mit (im Finder einblenden: Cmd + Shift + Punkt). Sie sorgt für HTTPS, die eigene 404-Seite und Caching.
 
 ## 4. Nach dem Hochladen
 
-- [ ] In `src/content.js` bei `hosting` Anbieter und Anschrift eintragen, neu bauen, erneut hochladen
-- [ ] AV-Vertrag beim Hoster abschließen (meist ein Klick im Kundenmenü)
+- [x] Hoster (netcup GmbH) ist in `src/content.js` → `hosting` eingetragen und erscheint in der Datenschutzerklärung
 - [ ] SSL im Kundenmenü aktivieren und https://camboapps.de testen
 - [ ] Impressum und Datenschutz einmal komplett lesen
 - [ ] E-Mail-Adresse auf die eigene Domain umstellen (z. B. hallo@camboapps.de) und in `src/content.js` ändern

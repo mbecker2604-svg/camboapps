@@ -23,7 +23,7 @@ export function Services() {
         <SectionHead
           eyebrow="Leistungen"
           title="Alles Digitale aus einer Hand"
-          text="Von der ersten Webseite bis zur KI im eigenen Betrieb: Ich unterstütze Sie dort, wo Sie gerade stehen, mit einem festen Ansprechpartner aus der Region."
+          text="Von der ersten Webseite bis zur KI im eigenen Unternehmen: Ich unterstütze Sie dort, wo Sie gerade stehen, mit einem festen Ansprechpartner aus der Region."
         />
         <div className="services">
           {services.map((s, i) => (
@@ -47,12 +47,12 @@ export function Trade() {
   const [active, setActive] = useState('alle')
   const ind = industries.find((x) => x.id === active)
   return (
-    <section className="section section-alt" id="handwerk">
+    <section className="section section-alt" id="branchen">
       <div className="container">
         <SectionHead
-          eyebrow="Für Handwerksbetriebe"
-          title="Weniger Zettel, mehr Zeit fürs Handwerk"
-          text="Typische Lösungen, die Betrieben im Alltag spürbar Arbeit abnehmen, passend zur Größe Ihres Teams und ohne IT-Abteilung. Wählen Sie Ihre Branche für konkrete Ideen."
+          eyebrow="Für Selbstständige & kleine Unternehmen"
+          title="Weniger Büro, mehr Zeit für Ihre Kunden"
+          text="Typische Lösungen, die Ein-Personen-Unternehmen und kleinen Teams im Alltag spürbar Arbeit abnehmen, ohne IT-Abteilung und ohne großes Budget. Wählen Sie Ihre Branche für konkrete Ideen."
         />
         <div className="trade-tabs reveal" role="tablist" aria-label="Branche">
           {[allTrades, ...industries.filter((x) => x.id !== 'sonst')].map((t) => (
@@ -91,16 +91,11 @@ export function Trade() {
             ))}
           </div>
         )}
-        <p className="trade-cta reveal">
-          <a className="btn btn-ghost" href={href('/#digital-check')}>
-            <Icon name="clipboard" size={18} /> Zum Digital-Check: Was passt zu meinem Betrieb?
-          </a>
-        </p>
         <div className="info-boxes">
           <div className="funding reveal">
             <div className="funding-badge">bis 50 %</div>
             <p>
-              <strong>Förderung nutzen:</strong> Mit dem Digitalbonus.Bayern können kleine Betriebe Zuschüsse für
+              <strong>Förderung nutzen:</strong> Mit dem Digitalbonus.Bayern können kleine Unternehmen Zuschüsse für
               Digitalisierungsprojekte ab 4.000 € erhalten, KI-Projekte eingeschlossen. Ich helfe bei der Einschätzung,
               ob Ihr Vorhaben passt. Den Antrag stellen Sie vor der Beauftragung, die Entscheidung trifft die
               Bezirksregierung.
@@ -228,7 +223,7 @@ export function Pricing() {
               className={`card plan ${p.highlight ? 'is-highlight' : ''}`}
               style={{ animationDelay: `${i * 90}ms` }}
             >
-              {p.highlight && <span className="plan-flag">Beliebt</span>}
+              {p.highlight && <span className="plan-flag">{p.tag || 'Beliebt'}</span>}
               <h3>{p.name}</h3>
               <p className="plan-price">
                 {p.price}
@@ -251,7 +246,7 @@ export function Pricing() {
               <a
                 className={`btn ${p.highlight ? '' : 'btn-ghost'} plan-btn`}
                 href={href('/#kontakt')}
-                onClick={(e) => prefillContact(`Hallo Herr Becker,\n\nich interessiere mich für das Paket „${p.name}“ (${p.price}).\n\nKurz zu meinem Betrieb:\n`, p.name, e)}
+                onClick={(e) => prefillContact(`Hallo Herr Becker,\n\nich interessiere mich für das Paket „${p.name}“ (${p.price}).\n\nKurz zu mir und meinem Unternehmen:\n`, p.name, e)}
               >
                 Anfragen
               </a>
@@ -377,7 +372,7 @@ export function About() {
           </p>
           <p>
             Hinter Cambo Apps steht <strong>{contact.name}</strong>, Professor für Informatik an der Hochschule
-            Kempten. Mein Anspruch: Technik so erklären und umsetzen, dass sie im Betriebsalltag einfach
+            Kempten. Mein Anspruch: Technik so erklären und umsetzen, dass sie im Arbeitsalltag einfach
             funktioniert, ohne Fachchinesisch und mit einem Ansprechpartner, der erreichbar ist.
           </p>
           <div className="about-person">

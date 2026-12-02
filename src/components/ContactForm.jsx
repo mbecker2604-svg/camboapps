@@ -82,7 +82,7 @@ export default function ContactForm() {
             <p className="eyebrow">Kontakt</p>
             <h2>Lassen Sie uns reden</h2>
             <p className="section-lead">
-              Erzählen Sie mir, wo es in Ihrem Betrieb hakt oder welche Idee Sie haben, ob fertig durchdacht oder nur
+              Erzählen Sie mir, wo es in Ihrem Unternehmen hakt oder welche Idee Sie haben, ob fertig durchdacht oder nur
               eine Skizze auf dem Bierdeckel. Das Erstgespräch (30 Minuten) ist kostenlos.
             </p>
             <ul className="contact-facts">
@@ -122,7 +122,7 @@ export default function ContactForm() {
                   <input name="name" required maxLength={100} autoComplete="name" />
                 </label>
                 <label>
-                  <span>Betrieb / Firma</span>
+                  <span>Firma</span>
                   <input name="company" maxLength={120} autoComplete="organization" />
                 </label>
               </div>

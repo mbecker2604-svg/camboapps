@@ -863,16 +863,158 @@ function AiDemo() {
   )
 }
 
+/* ---------- Demo 0: Fertig-Template „Website Start“ (eine Vorlage, drei Farbstile) ---------- */
+const starterStyles = [
+  { id: 'klar', label: 'Klar' },
+  { id: 'warm', label: 'Warm' },
+  { id: 'nacht', label: 'Nacht' },
+]
+
+const starterOffers = [
+  { title: 'Einzelcoaching', text: 'Ein Thema, das Sie gerade beschäftigt, in Ruhe sortiert. Vor Ort in Kempten oder per Video.', price: '90 € / 60 Min.' },
+  { title: 'Paket „Neustart“', text: 'Vier Termine für berufliche Veränderung: Standort bestimmen, Ziele klären, erste Schritte planen.', price: '320 €' },
+  { title: 'Workshop für Teams', text: 'Halber Tag zu Kommunikation oder Zusammenarbeit, für kleine Teams bis 10 Personen.', price: 'auf Anfrage' },
+]
+
+function StarterAvatar() {
+  return (
+    <svg viewBox="0 0 120 120" className="st-avatar" aria-hidden="true">
+      <circle cx="60" cy="60" r="60" className="st-av-bg" />
+      <circle cx="60" cy="48" r="20" className="st-av-fg" />
+      <path d="M22 112 Q26 78 60 76 Q94 78 98 112Z" className="st-av-fg" />
+      <path d="M40 46 Q42 22 62 24 Q82 26 80 50 Q78 36 62 36 Q48 36 40 46Z" className="st-av-hair" />
+    </svg>
+  )
+}
+
+function StarterDemo() {
+  const [style, setStyle] = useState('klar')
+  const [sent, setSent] = useState(false)
+  const [msg, setMsg] = useState('')
+  const scrollRef = useRef(null)
+  const refs = { angebot: useRef(null), ueber: useRef(null), kontakt: useRef(null) }
+  const jump = (k) => {
+    const box = scrollRef.current
+    const el = k === 'top' ? null : refs[k].current
+    if (box) box.scrollTo({ top: el ? el.offsetTop - 52 : 0, behavior: 'smooth' })
+  }
+
+  return (
+    <div className="demo-web-wrap">
+      <div className="demo-switch" role="tablist" aria-label="Farbstil">
+        {starterStyles.map((s) => (
+          <button key={s.id} className={style === s.id ? 'is-on' : ''} onClick={() => setStyle(s.id)} aria-selected={style === s.id} role="tab">
+            {s.label}
+          </button>
+        ))}
+      </div>
+      <div className="browser st-browser">
+        <div className="browser-bar">
+          <span />
+          <span />
+          <span />
+          <div className="browser-url">🔒 lena-hartmann.de</div>
+        </div>
+        <div className={`st st-${style}`} ref={scrollRef}>
+          <header className="st-head">
+            <button className="st-brand" onClick={() => jump('top')}>
+              <span className="st-mark">LH</span>
+              Lena Hartmann
+            </button>
+            <nav>
+              <button onClick={() => jump('angebot')}>Angebot</button>
+              <button onClick={() => jump('ueber')}>Über mich</button>
+              <button className="st-nav-cta" onClick={() => jump('kontakt')}>Kontakt</button>
+            </nav>
+          </header>
+
+          <section className="st-hero">
+            <svg className="st-blob" viewBox="0 0 200 200" aria-hidden="true">
+              <path d="M44 -58C57 -49 67 -34 71 -17C75 0 72 19 62 33C52 47 35 56 16 62C-3 68 -24 71 -40 62C-56 53 -67 32 -70 11C-73 -10 -68 -31 -55 -42C-42 -53 -21 -54 -2 -52C17 -50 31 -67 44 -58Z" transform="translate(100 100)" />
+            </svg>
+            <p className="st-kicker">Coaching & Beratung in Kempten</p>
+            <h4>Klarheit für Ihren nächsten Schritt.</h4>
+            <p>Ich begleite Menschen bei beruflichen Veränderungen, persönlich in Kempten oder online.</p>
+            <button className="st-btn" onClick={() => jump('kontakt')}>Kennenlerngespräch anfragen</button>
+          </section>
+
+          <section className="st-sec" ref={refs.angebot}>
+            <h5>Angebot</h5>
+            <div className="st-cards">
+              {starterOffers.map((o) => (
+                <article key={o.title} className="st-card">
+                  <strong>{o.title}</strong>
+                  <p>{o.text}</p>
+                  <span>{o.price}</span>
+                </article>
+              ))}
+            </div>
+          </section>
+
+          <section className="st-sec st-about" ref={refs.ueber}>
+            <StarterAvatar />
+            <div>
+              <h5>Über mich</h5>
+              <p>Ich bin Lena, ausgebildete Coachin und seit zwölf Jahren im Personalwesen zu Hause. Ich höre zu, stelle die richtigen Fragen und helfe Ihnen, selbst Antworten zu finden.</p>
+            </div>
+          </section>
+
+          <section className="st-sec" ref={refs.kontakt}>
+            <h5>Kontakt</h5>
+            <div className="st-contact">
+              <ul>
+                <li>✉️ hallo@lena-hartmann.de</li>
+                <li>📞 0831 123 456 78</li>
+                <li>📍 Musterstraße 1, 87435 Kempten</li>
+              </ul>
+              {sent ? (
+                <p className="st-sent">Danke! Ihre Nachricht ist angekommen. (Demo)</p>
+              ) : (
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault()
+                    if (msg.trim()) setSent(true)
+                  }}
+                >
+                  <textarea rows="3" placeholder="Ihre Nachricht" value={msg} onChange={(e) => setMsg(e.target.value)} aria-label="Ihre Nachricht" />
+                  <button className="st-btn" type="submit" disabled={!msg.trim()}>Senden</button>
+                </form>
+              )}
+            </div>
+          </section>
+
+          <footer className="st-foot">
+            © Lena Hartmann · Impressum · Datenschutz
+          </footer>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 const examples = [
   {
+    id: 'start',
+    tab: 'Fertig-Website',
+    company: 'Lena Hartmann Coaching',
+    kind: 'Website Start',
+    title: 'In drei Tagen professionell online',
+    situation: 'Eine selbstständige Coachin startet gerade. Sie braucht schnell einen seriösen Auftritt mit eigener Domain und E-Mail-Adresse, aber kein großes Budget.',
+    solution: 'Eine fertige Vorlage, gefüllt mit ihren Texten, Angeboten und ihrem Foto. Farbstil gewählt, Domain gesichert, E-Mail-Adresse eingerichtet, Impressum und Datenschutz angelegt. Probieren Sie die drei Farbstile aus.',
+    package: 'Paket „Website Start“',
+    price: '299 € + 29 €/Monat',
+    benefit: 'Professionell auffindbar ab dem ersten Tag, ohne lange Abstimmung und zu planbaren Kosten.',
+    Demo: StarterDemo,
+  },
+  {
     id: 'website',
-    tab: 'Handwerker-Website',
+    tab: 'Website zum Durchklicken',
     company: 'Schreinerei Alpholz',
     kind: 'Webseite',
     title: 'Eine Website, die Anrufe bringt',
     situation: 'Ein Schreinerbetrieb mit sechs Mitarbeitenden wird online kaum gefunden, die alte Seite ist auf dem Handy nicht lesbar.',
     solution: 'Klare Startseite mit Anruf-Knopf, eigene Seiten pro Leistung, Referenz-Galerie mit Filter und Großansicht, „Über uns“ mit Team und Öffnungszeiten und ein Anfrageformular, das die gewünschte Leistung gleich mitnimmt. Perfekt auf dem Handy.',
-    package: 'Paket „Handwerk Standard“',
+    package: 'Paket „Standard“',
     price: '1.490 €',
     benefit: 'Mehr Anfragen aus der Region, weniger Erklärungsbedarf am Telefon.',
     Demo: WebsiteDemo,
@@ -916,8 +1058,8 @@ export default function Showcase({ page = false }) {
           <p className="eyebrow">Beispiele</p>
           {page ? <h1>So könnte Ihr Projekt aussehen</h1> : <h2>So könnte Ihr Projekt aussehen</h2>}
           <p className="section-lead">
-            Drei typische Projekte für Betriebe aus der Region, zum Ausprobieren. Die Firmen sind erfunden, die Lösungen
-            sind genau so umsetzbar.
+            Vier typische Projekte zum Ausprobieren, von der fertigen Website für Selbstständige bis zur KI. Die Firmen
+            sind erfunden, die Lösungen sind genau so umsetzbar.
           </p>
         </div>
 
@@ -948,9 +1090,9 @@ export default function Showcase({ page = false }) {
             <a
               className="btn"
               href={href('/#kontakt')}
-              onClick={(e) => prefillContact(`Hallo Herr Becker,\n\nich habe das Beispiel „${ex.tab}“ gesehen. So etwas könnte ich mir für meinen Betrieb vorstellen.\n\nKurz zu meinem Betrieb:\n`, ex.tab, e)}
+              onClick={(e) => prefillContact(`Hallo Herr Becker,\n\nich habe das Beispiel „${ex.tab}“ gesehen. So etwas könnte ich mir auch vorstellen.\n\nKurz zu mir und meinem Unternehmen:\n`, ex.tab, e)}
             >
-              So etwas für meinen Betrieb <Icon name="arrow" size={18} />
+              So etwas möchte ich auch <Icon name="arrow" size={18} />
             </a>
           </div>
           <div className="ex-demo">

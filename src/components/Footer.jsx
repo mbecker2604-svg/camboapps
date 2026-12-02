@@ -13,7 +13,6 @@ export default function Footer() {
           © {new Date().getFullYear()} {contact.company} · Kempten im Allgäu
         </p>
         <nav className="footer-nav" aria-label="Rechtliches">
-          <a href={href('/digital-check/')}>Digital-Check</a>
           <a href={href('/beispiele/')}>Beispiele</a>
           <a href={href('/preisrechner/')}>Preisrechner</a>
           <a href={href('/wissen/')}>Wissen</a>

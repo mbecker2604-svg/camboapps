@@ -4,7 +4,8 @@
 
 - **Steuerstatus** klären (Kleinunternehmer oder Regelbesteuerung), dann in `src/content.js` `pricing.vatMode` auf `'klein'` oder `'regel'` setzen. Der Hinweis unter den Preisen ändert sich automatisch.
 - **Referenzen** liefern: sobald echte Kundenprojekte da sind, kommen sie auf die Seite (der ausgeblendete Abschnitt „Eigene Apps“ in `Sections.jsx` kann dafür wiederverwendet werden).
-- **Hosting** wählen (siehe `DEPLOY.md`), danach Anbieter in `src/content.js` → `hosting` eintragen und Seite hochladen.
+- **Hosting bei netcup** einrichten: Webhosting 1000 buchen, Domain zuordnen, SSL, Postfach kontakt@camboapps.de, hochladen (Schritt für Schritt in `DEPLOY.md`). Hoster ist in der Datenschutzerklärung schon eingetragen.
+- **Vorlage für „Website Start“ als eigenes Projekt** anlegen: wiederverwendbare statische Vorlage (Inhalte in einer Datei, 3 Farbstile), aus der echte Kundenseiten in wenigen Stunden entstehen. Klären: läuft Hosting über eigenen netcup-Sammeltarif oder pro Kunde?
 - **FAQ-Antworten prüfen**: Nutzungsrechte/Quellcode, Projektdauer, Zahlungsplan (50/50) und Texte für 90 €/Seite sind Vorschläge – bitte bestätigen oder anpassen (`src/content.js` → `faq`).
 - **Fachartikel gegenlesen**, sie erscheinen unter deinem Namen.
 - **Kontaktformular**: Absender-Adresse kontakt@camboapps.de beim Hoster anlegen (siehe `DEPLOY.md`).
@@ -12,6 +13,9 @@
 
 ## Erledigt
 
+- **Zielgruppe umgestellt auf Selbstständige und kleine Unternehmen** (02.12.2026): Startbild, Leistungen, neuer Abschnitt „Für Selbstständige & kleine Unternehmen“ mit 8 Branchen (Coaching, Praxis, Fotografie, Friseur & Kosmetik, Ferienwohnung & Gastro, Handwerk, Laden, Kurse), Paketnamen „Standard“/„Plus“, FAQ, Fachartikel (neue Titel und Adressen), Google-Titel und -Beschreibungen, Vorschaubild. „Website + App“ steht jetzt unter „Apps & Web-Apps“.
+- **Fertig-Website „Website Start“** (02.12.2026): 299 € einmalig + 29 €/Monat (Hosting, Domain, E-Mail, Updates; 12 Monate Mindestlaufzeit, bitte prüfen). Preiskarte, FAQ, Hinweis im Preisrechner, Branchen-Ideen, `PREISE.md`, neues erstes Beispiel „Fertig-Website“ (Coachin Lena Hartmann, fiktiv) mit drei umschaltbaren Farbstilen Klar, Warm, Nacht.
+- **Digital-Check ausgeblendet** (02.12.2026): Abschnitt, Unterseite, Menü- und Footer-Link, Sitemap. Code bleibt (`DigitalCheck.jsx`, `digitalCheck` in `content.js`), Wiedereinschalten über `App.jsx`. Startangebot: „kostenloses Erstgespräch mit Einschätzung“ statt Digital-Check.
 - **Abschnitt „Eigene Apps“ ausgeblendet** (30.11.2026): zu wenig für Werbung, Referenzen folgen. Kennzahl „4 eigene Apps“ ersetzt durch „Prof. für Informatik“.
 - **Auftragszettel-Demo im Dunkelmodus** (30.11.2026): Handy-App „Elektro Funkenflug“ folgt jetzt dem hellen/dunklen Design.
 - **Prototypen & E-Rechnung** (30.11.2026): neue Preis-Kategorien „Prototypen“ (ab 149 €, voll anrechenbar) und „E-Rechnung“ (Check 190 €, Einrichtung ab 490 €), in Leistungen, Infobox, Digital-Check, Preisrechner und FAQ. App-Prototyp 990 € → 490 €.

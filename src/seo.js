@@ -14,7 +14,7 @@ const business = {
   email: contact.email,
   image: OG_IMAGE,
   logo: `${SITE}/icon-512.png`,
-  description: 'Webseiten, Web-Apps, Apps und KI-Beratung für Handwerk und kleine Unternehmen aus Kempten im Allgäu.',
+  description: 'Webseiten, Web-Apps, Apps und KI-Beratung für Selbstständige und kleine Unternehmen aus Kempten im Allgäu.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: contact.street,
@@ -47,9 +47,9 @@ const faqLd = {
 export const pages = [
   {
     path: '/',
-    title: 'Cambo Apps Allgäu – Webseiten, Apps & KI für Handwerk aus Kempten',
+    title: 'Cambo Apps Allgäu – Webseiten, Apps & KI für Selbstständige und kleine Unternehmen aus Kempten',
     description:
-      'Webseiten, Web-Apps, Apps und KI-Beratung für Handwerksbetriebe und kleine Unternehmen im Allgäu. Faire Festpreise, Startangebot für die ersten 5 Kunden.',
+      'Webseiten, Web-Apps, Apps und KI-Beratung für Selbstständige und kleine Unternehmen im Allgäu. Fertige Website schon ab 299 €, faire Festpreise, Startangebot für die ersten 5 Kunden.',
     jsonld: [business, faqLd],
     priority: '1.0',
   },
@@ -62,18 +62,10 @@ export const pages = [
     priority: '0.8',
   },
   {
-    path: '/digital-check/',
-    title: 'Digital-Check für Handwerksbetriebe: Wie digital ist Ihr Betrieb? – Cambo Apps Allgäu',
-    description:
-      'Kostenloser Selbsttest in drei Minuten: Wo steht Ihr Betrieb digital, was brauchen Sie wirklich – Website, App, Online-Termine, KI? Mit Branchenideen und Empfehlungen.',
-    jsonld: [business],
-    priority: '0.9',
-  },
-  {
     path: '/beispiele/',
-    title: 'Beispiele: Website, Auftrags-App und KI-Assistent für Handwerker – Cambo Apps Allgäu',
+    title: 'Beispiele: Fertig-Website, Website, Auftrags-App und KI-Assistent – Cambo Apps Allgäu',
     description:
-      'Drei Beispielprojekte zum Ausprobieren: Handwerker-Website, digitaler Auftragszettel und lokaler KI-Assistent – so könnte Ihr Projekt aussehen.',
+      'Vier Beispielprojekte zum Ausprobieren: fertige Website für Selbstständige, Website zum Durchklicken, digitaler Auftragszettel und lokaler KI-Assistent.',
     jsonld: [business],
     priority: '0.8',
   },
@@ -88,7 +80,7 @@ export const pages = [
   {
     path: '/wissen/',
     title: 'Wissen: Fachartikel zu KI, Webseiten und Förderung – Cambo Apps Allgäu',
-    description: 'Praxiswissen für Handwerk und kleine Unternehmen: KI im Betrieb, lokale KI, Handwerker-Websites, Digitalbonus.Bayern.',
+    description: 'Praxiswissen für Selbstständige und kleine Unternehmen: KI im Alltag, lokale KI, die richtige Website, Barrierefreiheit, Digitalbonus.Bayern.',
     priority: '0.7',
   },
   ...articles.map((a) => ({

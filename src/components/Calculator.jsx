@@ -98,7 +98,7 @@ export default function Calculator() {
       `Richtpreis laut Preisrechner: ${result.isFrom ? 'ab ' : ''}${eur(result.total)}` +
       (careSel.price ? `\nBetreuung: ${careSel.label} (${eur(careSel.price)}/Monat)` : '') +
       (offer ? `\nIch interessiere mich für das Startangebot.` : '') +
-      `\n\nKurz zu meinem Betrieb:\n`
+      `\n\nKurz zu mir und meinem Unternehmen:\n`
     )
   }
 
@@ -142,6 +142,10 @@ export default function Calculator() {
                     <input type="range" min="1" max="20" value={pages} onChange={(e) => setPages(Number(e.target.value))} />
                     <small>Startseite, Leistungen, Über uns, Referenzen, Kontakt … jede Seite zählt einzeln.</small>
                   </label>
+                  <p className="calc-tip">
+                    <Icon name="spark" size={15} /> Tipp für den schnellen Start: Die fertige Website <strong>„Website Start“</strong> mit Domain und
+                    E-Mail-Adresse gibt es schon für <strong>299 €</strong> + 29 €/Monat.
+                  </p>
                   <p className="calc-sub">Extras</p>
                   {c.webExtras.map((x) => (
                     <Check

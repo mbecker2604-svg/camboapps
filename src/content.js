@@ -16,19 +16,19 @@ export const about = {
   title: 'Prof. Dr. Matthias Becker',
   photo: 'portrait.jpg',
   lead:
-    'Ursprünglich aus Nordrhein-Westfalen, seit fünf Jahren im Allgäu zu Hause. Hauptberuflich bin ich Professor für Informatik an der Hochschule Kempten, nebenbei helfe ich Betrieben aus der Region, digital besser zu werden.',
+    'Ursprünglich aus Nordrhein-Westfalen, seit fünf Jahren im Allgäu zu Hause. Hauptberuflich bin ich Professor für Informatik an der Hochschule Kempten, nebenbei helfe ich Selbstständigen und kleinen Unternehmen aus der Region, digital besser zu werden.',
   tags: ['Professor für Informatik', 'Mathematik & Web Engineering', 'Forschung: KI in der Lehre', 'Kempten im Allgäu'],
   story: [
     'An der Hochschule Kempten unterrichte ich vor allem Mathematik, außerdem Web Engineering. Mein Alltag besteht also darin, komplizierte Dinge so zu erklären, dass sie verständlich werden. Genau das ist auch mein Anspruch an jedes Projekt.',
     'Außerdem habe ich ein großes Forschungsprojekt zum Einsatz von künstlicher Intelligenz in der Lehre. Ich weiß daher aus erster Hand, was KI heute wirklich kann, wo ihre Grenzen liegen und worauf man bei Datenschutz und Sicherheit achten muss.',
-    'Mit Cambo Apps bringe ich dieses Wissen in die Praxis: zu Handwerksbetrieben und kleinen Unternehmen, die eine gute Webseite, eine passende App oder einen ehrlichen Rat zum Thema KI brauchen. Ohne Fachchinesisch, mit einem Ansprechpartner direkt vor Ort.',
+    'Mit Cambo Apps bringe ich dieses Wissen in die Praxis: zu Selbstständigen und kleinen Unternehmen, die eine gute Webseite, eine passende App oder einen ehrlichen Rat zum Thema KI brauchen. Ohne Fachchinesisch, mit einem Ansprechpartner direkt vor Ort.',
   ],
   path: [
     { when: 'Herkunft', title: 'Nordrhein-Westfalen', text: 'Dort liegen meine Wurzeln.' },
     { when: 'seit 5 Jahren', title: 'Allgäu', text: 'Angekommen zwischen Bergen, Iller und Kässpatzen.' },
     { when: 'Hauptberuf', title: 'Hochschule Kempten', text: 'Professor für Informatik, Lehre in Mathematik und Web Engineering.' },
     { when: 'Forschung', title: 'KI in der Lehre', text: 'Ein großes Forschungsprojekt an der Hochschule.' },
-    { when: 'nebenbei', title: 'Cambo Apps', text: 'Webseiten, Apps und KI-Beratung für Betriebe aus der Region.' },
+    { when: 'nebenbei', title: 'Cambo Apps', text: 'Webseiten, Apps und KI-Beratung für Selbstständige und kleine Unternehmen.' },
   ],
   values: [
     { icon: 'brain', title: 'Wissen aus der Forschung', text: 'Aktuelles Know-how zu KI und Web-Technologien, nicht aus dem Werbeprospekt, sondern aus Lehre und Forschung.' },
@@ -44,22 +44,22 @@ export const services = [
   {
     icon: 'globe',
     title: 'Webseiten',
-    text: 'Schnelle, moderne Webseiten, die auf dem Handy gut aussehen und bei Google gefunden werden. Auf Wunsch barrierefrei oder zusätzlich als App im App Store.',
+    text: 'Schnelle, moderne Webseiten, die auf dem Handy gut aussehen und bei Google gefunden werden. Als fertige Website mit eigener Domain und E-Mail schon ab 299 €.',
   },
   {
     icon: 'tools',
     title: 'Apps & Web-Apps',
-    text: 'Auftragszettel, Zeiterfassung, Kundenportal oder eine App für iOS und Android: Software, die genau zu Ihren Abläufen passt, statt umgekehrt.',
+    text: 'Online-Terminbuchung, Kundenportal, Zeiterfassung oder eine App für iOS und Android: Software, die genau zu Ihren Abläufen passt, statt umgekehrt.',
   },
   {
     icon: 'brain',
     title: 'KI-Beratung & lokale KI',
-    text: 'Was kann KI in Ihrem Betrieb wirklich leisten? Auf Wunsch mit lokalen Modellen, bei denen Ihre Daten im Haus bleiben.',
+    text: 'Was kann KI in Ihrem Arbeitsalltag wirklich leisten? Auf Wunsch mit lokalen Modellen, bei denen Ihre Daten im Haus bleiben.',
   },
   {
     icon: 'receipt',
     title: 'E-Rechnung',
-    text: 'XRechnung und ZUGFeRD empfangen und schreiben, passend zu Ihrer Software. Ab 2027 Pflicht für größere Betriebe, ab 2028 für alle.',
+    text: 'XRechnung und ZUGFeRD empfangen und schreiben, passend zu Ihrer Software. Ab 2027 Pflicht für größere Unternehmen, ab 2028 für alle.',
   },
   {
     icon: 'compass',
@@ -73,20 +73,20 @@ export const services = [
   },
 ]
 
-// Typische Anwendungsfälle im Handwerk
+// Typische Anwendungsfälle für Selbstständige und kleine Unternehmen (Abschnitt „Branchen“, Reiter „Alle Branchen“)
 export const tradeUseCases = [
-  { icon: 'calendar', title: 'Online-Termine', text: 'Kunden buchen Termine selbst, rund um die Uhr. Weniger Telefonate während der Arbeit.' },
-  { icon: 'tablet', title: 'Angebot vor Ort', text: 'Aufmaß und Angebot direkt beim Kunden auf dem Tablet, statt abends am Schreibtisch.' },
-  { icon: 'clipboard', title: 'Digitale Auftragszettel', text: 'Aufträge, Fotos und Unterschrift digital. Nichts geht mehr verloren, alles ist sofort im Büro.' },
-  { icon: 'clock', title: 'Zeiterfassung', text: 'Arbeitszeiten pro Baustelle per Handy erfassen, sauber für Lohn und Nachkalkulation.' },
-  { icon: 'users', title: 'Kundenportal', text: 'Kunden sehen Status, Termine und Dokumente online. Weniger Rückfragen, mehr Vertrauen.' },
-  { icon: 'brain', title: 'KI-Assistent im Büro', text: 'Hilft bei Angeboten, E-Mails und Fragen zu Preislisten, lokal betrieben, Ihre Daten bleiben im Betrieb.' },
+  { icon: 'globe', title: 'In 3 Tagen online', text: 'Fertige Website mit Ihren Texten und Fotos, eigener Domain und E-Mail-Adresse. Ohne lange Abstimmung, ab 299 €.' },
+  { icon: 'calendar', title: 'Online-Termine', text: 'Kunden buchen Termine selbst, rund um die Uhr. Weniger Telefonate, während Sie arbeiten.' },
+  { icon: 'mail', title: 'Professionelle E-Mail', text: 'info@ihr-name.de statt Gratis-Adresse: wirkt seriöser und bleibt Ihnen, auch wenn Sie den Anbieter wechseln.' },
+  { icon: 'receipt', title: 'Rechnungen digital', text: 'Angebote und Rechnungen sauber erstellen, E-Rechnungen empfangen und an das Steuerbüro weitergeben.' },
+  { icon: 'users', title: 'Kundenbereich', text: 'Kunden sehen Termine, Unterlagen oder Fotos online. Weniger Rückfragen, mehr Vertrauen.' },
+  { icon: 'brain', title: 'KI als Assistent', text: 'Hilft bei Texten, E-Mails und Social-Media-Beiträgen. Auf Wunsch lokal, damit Kundendaten bei Ihnen bleiben.' },
 ]
 
 // Hosting – für die Datenschutzerklärung eintragen, sobald feststeht, wo die Seite liegt.
 export const hosting = {
-  name: null, // z. B. 'ALL-INKL.COM – Neue Medien Münnich'
-  address: null, // z. B. 'Hauptstraße 68, 02742 Friedersdorf'
+  name: 'netcup GmbH',
+  address: 'Emmy-Noether-Straße 10, 76131 Karlsruhe',
 }
 
 // Startangebot für die ersten Kunden.
@@ -101,7 +101,7 @@ export const launchOffer = {
   perks: [
     '25 % Rabatt auf Ihr erstes Projekt',
     '3 Monate Betreuung geschenkt',
-    'Kostenloser Digital-Check für Ihren Betrieb (60 Min.)',
+    'Kostenloses Erstgespräch mit ehrlicher Einschätzung (60 Min.)',
   ],
   deal: 'Im Gegenzug darf ich Ihr Projekt als Referenz zeigen und Sie geben mir ein kurzes, ehrliches Feedback.',
   until: 'Gültig für Aufträge bis 30.06.2027.',
@@ -122,32 +122,33 @@ export const pricing = {
       label: 'Webseiten',
       plans: [
         {
+          name: 'Website Start',
+          price: '299 €',
+          unit: 'einmalig + 29 € / Monat',
+          highlight: true,
+          tag: 'Fertig-Website',
+          features: ['fertige Vorlage, 3 Farbstile zur Wahl', 'Ihre Domain gesichert', 'E-Mail-Adresse eingerichtet', 'Impressum & Datenschutz-Grundgerüst', 'in 3 Werktagen online'],
+        },
+        {
           name: 'Visitenkarte',
           price: '690 €',
           unit: 'einmalig',
-          features: ['Onepager, mobil optimiert', 'Kontakt & Anfahrt', 'Grundgerüst Impressum & Datenschutz', 'Google-Grundeinrichtung'],
+          features: ['Onepager im eigenen Design', 'Kontakt & Anfahrt', 'Grundgerüst Impressum & Datenschutz', 'Google-Grundeinrichtung'],
         },
         {
-          name: 'Handwerk Standard',
+          name: 'Standard',
           price: '1.490 €',
           unit: 'einmalig',
-          highlight: true,
           features: ['bis 6 Seiten', 'Leistungen & Referenz-Galerie', 'Anfrageformular', 'Google-Unternehmensprofil einrichten', 'Basis-SEO'],
         },
         {
-          name: 'Handwerk Plus',
+          name: 'Plus',
           price: '2.490 €',
           unit: 'einmalig',
-          features: ['bis 12 Seiten', 'Inhalte selbst pflegbar', 'Seite für Stellenanzeigen', 'Online-Terminbuchung eingebunden'],
-        },
-        {
-          name: 'Website + App',
-          price: 'ab 4.900 €',
-          unit: 'einmalig',
-          features: ['Website und App für iOS & Android', 'Neuigkeiten per Push-Nachricht', 'Termine & Vorbestellungen', 'Inhalte selbst pflegbar'],
+          features: ['bis 12 Seiten', 'Inhalte selbst pflegbar', 'Neuigkeiten oder Blog', 'Online-Terminbuchung eingebunden'],
         },
       ],
-      note: 'Barrierefrei nach WCAG 2.1 (BFSG): Check 390 €, Umsetzung ab + 490 €. Lieber ohne Anfangsinvestition? Website im Abo: Handwerk Standard inkl. Betreuung für 99 €/Monat (24 Monate).',
+      note: 'Barrierefrei nach WCAG 2.1 (BFSG): Check 390 €, Umsetzung ab + 490 €. Website Start: 29 €/Monat für Hosting, Domain, E-Mail-Postfach und Updates, monatlich kündbar nach 12 Monaten. Lieber ohne Anfangsinvestition? Website im Abo: Standard inkl. Betreuung für 99 €/Monat (24 Monate).',
     },
     {
       id: 'apps',
@@ -171,6 +172,12 @@ export const pricing = {
           price: 'ab 7.900 €',
           unit: 'einmalig',
           features: ['App für iOS und Android', 'Veröffentlichung in den Stores', 'klickbarer Prototyp vorab (auch einzeln ab 490 €)'],
+        },
+        {
+          name: 'Website + App',
+          price: 'ab 4.900 €',
+          unit: 'einmalig',
+          features: ['Website und App für iOS & Android', 'Neuigkeiten per Push-Nachricht', 'Termine & Vorbestellungen', 'Inhalte selbst pflegbar'],
         },
       ],
       note: 'Größere Projekte mit mehreren Rollen und Schnittstellen ab 14.000 € oder nach Aufwand.',
@@ -196,7 +203,7 @@ export const pricing = {
           name: 'Funktions-Prototyp',
           price: 'ab 1.490 €',
           unit: 'einmalig',
-          features: ['ein echter Ablauf mit echten Daten', 'z. B. Auftragszettel oder Zeiterfassung', '4 Wochen im Betrieb testen', 'danach ausbauen oder lassen'],
+          features: ['ein echter Ablauf mit echten Daten', 'z. B. Auftragszettel oder Zeiterfassung', '4 Wochen im Alltag testen', 'danach ausbauen oder lassen'],
         },
         {
           name: 'KI-Prototyp',
@@ -241,14 +248,14 @@ export const pricing = {
           name: 'KI-Workshop',
           price: '590 €',
           unit: 'halber Tag',
-          features: ['vor Ort oder online, bis 8 Personen', 'Was kann KI im Betrieb?', 'Datenschutz & Sicherheit', 'praktische Übungen'],
+          features: ['vor Ort oder online, bis 8 Personen', 'Was kann KI für mich tun?', 'Datenschutz & Sicherheit', 'praktische Übungen'],
         },
         {
           name: 'Lokale KI einrichten',
           price: 'ab 1.490 €',
           unit: 'zzgl. Hardware',
           highlight: true,
-          features: ['Beratung zur passenden Hardware', 'lokales Sprachmodell mit Chat-Oberfläche', 'Daten verlassen den Betrieb nicht', 'Einweisung fürs Team'],
+          features: ['Beratung zur passenden Hardware', 'lokales Sprachmodell mit Chat-Oberfläche', 'Daten verlassen das Haus nicht', 'Einweisung fürs Team'],
         },
         {
           name: 'KI-Assistent mit Ihren Dokumenten',
@@ -340,6 +347,10 @@ export const steps = [
 // Häufige Fragen (erscheinen auf der Startseite und als Google-FAQ)
 export const faq = [
   {
+    q: 'Was ist im Paket „Website Start“ enthalten?',
+    a: 'Eine fertige, moderne Website auf einer Seite, aufgebaut aus einer bewährten Vorlage in einem von drei Farbstilen. Dazu sichere ich Ihre Wunsch-Domain, richte Ihre E-Mail-Adresse ein (z. B. info@ihr-name.de) und lege das Grundgerüst für Impressum und Datenschutz an. Sie schicken mir Texte, Fotos und Logo, ich setze alles in etwa drei Werktagen um. Einmalig 299 €, danach 29 € im Monat für Hosting, Domain, E-Mail und Updates. Ideal für Selbstständige und kleine Unternehmen, die schnell und günstig online sein wollen. Wer ein eigenes Design oder mehrere Seiten braucht, ist mit der Visitenkarte oder dem Paket Standard besser bedient.',
+  },
+  {
     q: 'Wem gehört die Website oder App am Ende?',
     a: 'Ihnen. Nach vollständiger Bezahlung erhalten Sie alle Nutzungsrechte und auf Wunsch den kompletten Quellcode. Sie sind nicht an mich gebunden.',
   },
@@ -361,7 +372,7 @@ export const faq = [
   },
   {
     q: 'Ist eine lokale KI wirklich datenschutzfreundlich?',
-    a: 'Ja, das ist ihr großer Vorteil: Das Sprachmodell läuft auf einem Rechner in Ihrem Betrieb, Ihre Daten verlassen das Haus nicht. Wichtig bleiben trotzdem klare Regeln, wer worauf zugreifen darf.',
+    a: 'Ja, das ist ihr großer Vorteil: Das Sprachmodell läuft auf einem Rechner bei Ihnen, Ihre Daten verlassen das Haus nicht. Wichtig bleiben trotzdem klare Regeln, wer worauf zugreifen darf.',
   },
   {
     q: 'Muss meine Website barrierefrei sein?',
@@ -369,15 +380,15 @@ export const faq = [
   },
   {
     q: 'Was bringt mir ein Prototyp?',
-    a: 'Sie sehen und testen Ihre Idee, bevor Sie viel Geld ausgeben: als klickbaren Entwurf auf dem Handy oder sogar mit echten Daten im Betrieb. Ein Website-Entwurf kostet 149 €, ein App-Prototyp 490 €. Wird daraus ein Projekt, rechne ich den Preis voll an.',
+    a: 'Sie sehen und testen Ihre Idee, bevor Sie viel Geld ausgeben: als klickbaren Entwurf auf dem Handy oder sogar mit echten Daten im Alltag. Ein Website-Entwurf kostet 149 €, ein App-Prototyp 490 €. Wird daraus ein Projekt, rechne ich den Preis voll an.',
   },
   {
-    q: 'Muss mein Betrieb E-Rechnungen schreiben?',
+    q: 'Muss ich E-Rechnungen schreiben?',
     a: 'Empfangen können müssen alle Betriebe E-Rechnungen schon seit dem 1. Januar 2025. Schreiben müssen sie ab dem 1. Januar 2027 alle Betriebe mit mehr als 800.000 € Umsatz im Vorjahr, ab dem 1. Januar 2028 alle übrigen. Eine PDF per E-Mail ist keine E-Rechnung, gefragt sind Formate wie XRechnung oder ZUGFeRD. Ich prüfe Ihre Software, richte Empfang und Versand ein und binde Ihr Steuerbüro an. Die steuerliche Beratung bleibt bei Ihrem Steuerbüro.',
   },
   {
     q: 'Arbeiten Sie nur im Allgäu?',
-    a: 'Am liebsten persönlich in Kempten und im Allgäu. Vieles lässt sich aber genauso gut per Video und Telefon erledigen, deshalb arbeite ich auch mit Betrieben außerhalb der Region.',
+    a: 'Am liebsten persönlich in Kempten und im Allgäu. Vieles lässt sich aber genauso gut per Video und Telefon erledigen, deshalb arbeite ich auch mit Kunden außerhalb der Region.',
   },
   {
     q: 'Wie läuft die Bezahlung?',
@@ -396,9 +407,9 @@ export const calculator = {
   // Webseite: Grundpreis nach Seitenzahl
   webBase(pages) {
     if (pages <= 1) return { name: 'Visitenkarte', price: 690 }
-    if (pages <= 6) return { name: 'Handwerk Standard', price: 1490 }
-    if (pages <= 12) return { name: 'Handwerk Plus', price: 2490 }
-    return { name: 'Handwerk Plus + Zusatzseiten', price: 2490 + (pages - 12) * 120 }
+    if (pages <= 6) return { name: 'Standard', price: 1490 }
+    if (pages <= 12) return { name: 'Plus', price: 2490 }
+    return { name: 'Plus + Zusatzseiten', price: 2490 + (pages - 12) * 120 }
   },
   webExtras: [
     { id: 'texts', label: 'Texte schreiben lassen', perPage: 90 },
@@ -447,100 +458,101 @@ export const calculator = {
   fundingThreshold: 4000,
 }
 
-// ===== Branchen-Ideen (Abschnitt „Für Handwerksbetriebe“ und Ergebnis im Digital-Check) =====
+// ===== Branchen-Ideen (Abschnitt „Für Selbstständige & kleine Unternehmen“) =====
 export const industries = [
   {
-    id: 'elektro',
-    label: 'Elektro',
+    id: 'coaching',
+    label: 'Coaching & Beratung',
     ideas: [
-      { icon: 'clipboard', title: 'Auftragszettel mit Messprotokoll', text: 'Aufträge, Messwerte, Fotos und Unterschrift auf dem Handy. Das Protokoll geht automatisch als PDF ins Büro.', option: 'jobs' },
-      { icon: 'globe', title: 'Anfrage mit Foto für Wallbox & PV', text: 'Kunden laden ein Foto vom Zählerschrank hoch. Sie sehen vorab, was vor Ort ansteht, und sparen eine Anfahrt.', option: 'site' },
-      { icon: 'phone', title: 'E-Check-Erinnerung per App', text: 'Gewerbekunden werden rechtzeitig an die nächste Prüfung erinnert und buchen den Termin mit einem Tipp.', option: 'siteapp' },
+      { icon: 'globe', title: 'Fertige Website mit Profil', text: 'Wer Sie sind, was Sie anbieten, was es kostet: klar auf einer Seite, mit Foto und Kontakt. In drei Tagen online.', option: 'starter' },
+      { icon: 'calendar', title: 'Erstgespräch online buchen', text: 'Interessenten wählen selbst einen freien Termin für das Kennenlerngespräch, inklusive Erinnerung per E-Mail.', option: 'booking' },
+      { icon: 'brain', title: 'KI für Texte & Nachbereitung', text: 'Entwürfe für Angebote, Newsletter und Protokolle in Minuten. Auf Wunsch lokal, damit vertrauliche Inhalte bei Ihnen bleiben.', option: 'ai' },
     ],
   },
   {
-    id: 'sanitaer',
-    label: 'Sanitär & Heizung',
+    id: 'praxis',
+    label: 'Praxis & Therapie',
     ideas: [
-      { icon: 'calendar', title: 'Wartungstermine online', text: 'Kunden wählen selbst einen Termin für die Heizungswartung. Das Telefon klingelt seltener, die Planung wird ruhiger.', option: 'booking' },
-      { icon: 'phone', title: 'App mit Notdienst-Knopf & News', text: 'Notdienstnummer, Neuigkeiten zu Förderungen und Wartungserinnerungen direkt auf dem Handy Ihrer Kunden.', option: 'siteapp' },
-      { icon: 'brain', title: 'KI-Assistent für Preislisten', text: 'Fragen zu Ersatzteilen, Preisen und Montageanleitungen in Sekunden beantwortet, lokal und datenschutzfreundlich.', option: 'ai' },
+      { icon: 'calendar', title: 'Termine online vergeben', text: 'Patientinnen und Patienten buchen freie Termine selbst. Das Telefon klingelt seltener, während Sie behandeln.', option: 'booking' },
+      { icon: 'globe', title: 'Website mit Leistungen & Anfahrt', text: 'Behandlungen, Preise für Selbstzahler, Team und Anfahrt auf einen Blick, auch auf dem Handy gut lesbar.', option: 'site' },
+      { icon: 'users', title: 'Barrierefrei für alle', text: 'Große Schrift, gute Kontraste, Bedienung ohne Maus: wichtig für ältere Menschen und alle mit Einschränkungen.', option: 'a11y' },
     ],
   },
   {
-    id: 'schreiner',
-    label: 'Schreiner & Tischler',
+    id: 'kreativ',
+    label: 'Fotografie & Design',
     ideas: [
-      { icon: 'globe', title: 'Website mit Referenz-Galerie', text: 'Ihre schönsten Arbeiten groß in Szene gesetzt. Nichts überzeugt Kunden mehr als echte Projekte aus der Region.', option: 'site' },
-      { icon: 'tools', title: 'Möbel-Konfigurator mit Richtpreis', text: 'Maße, Holzart, Oberfläche wählen und sofort einen Richtpreis sehen. Die Anfrage kommt mit allen Details bei Ihnen an.', option: 'shop' },
-      { icon: 'users', title: 'Kundenportal mit Projektstatus', text: 'Kunden sehen Entwürfe, Termine und den Stand ihres Auftrags, ohne nachzufragen.', option: 'portal' },
+      { icon: 'globe', title: 'Portfolio, das wirkt', text: 'Ihre besten Arbeiten groß und schnell geladen, sortiert nach Themen. Nichts überzeugt mehr als echte Projekte.', option: 'starter' },
+      { icon: 'users', title: 'Online-Galerie für Kunden', text: 'Kunden sehen ihre Fotos in einem geschützten Bereich, wählen Favoriten aus und laden sie herunter.', option: 'portal' },
+      { icon: 'tools', title: 'Paket-Rechner mit Richtpreis', text: 'Hochzeit, Business-Porträt oder Produktfotos: Paket wählen, Richtpreis sehen, Anfrage mit allen Details senden.', option: 'shop' },
     ],
   },
   {
-    id: 'maler',
-    label: 'Maler & Stuckateur',
-    ideas: [
-      { icon: 'tools', title: 'Angebotsrechner für Flächen', text: 'Raumgröße und Leistungen eingeben, Richtpreis erhalten. So kommen vorqualifizierte Anfragen herein.', option: 'shop' },
-      { icon: 'globe', title: 'Vorher-nachher-Galerie', text: 'Mit einem Schieberegler zeigen, was Sie aus einem Raum oder einer Fassade machen.', option: 'site' },
-      { icon: 'calendar', title: 'Besichtigungstermin online', text: 'Kunden buchen den Vor-Ort-Termin direkt, Sie bekommen alle Infos vorab.', option: 'booking' },
-    ],
-  },
-  {
-    id: 'dach',
-    label: 'Dachdecker & Zimmerer',
-    ideas: [
-      { icon: 'clipboard', title: 'Baustellen-Fotodoku', text: 'Fotos und Notizen pro Baustelle, sauber sortiert. Hilft bei Abnahme, Nachträgen und Gewährleistung.', option: 'jobs' },
-      { icon: 'phone', title: 'Schadensmeldung nach Sturm', text: 'Kunden melden Schäden mit Fotos und Adresse über die App. Sie sehen sofort, was dringend ist.', option: 'siteapp' },
-      { icon: 'users', title: 'Baufortschritt im Kundenportal', text: 'Bauherren sehen Zeitplan und Fotos vom Baufortschritt, auch wenn sie nicht vor Ort sind.', option: 'portal' },
-    ],
-  },
-  {
-    id: 'kfz',
-    label: 'Kfz-Werkstatt',
-    ideas: [
-      { icon: 'calendar', title: 'Termin für Reifen & HU online', text: 'Reifenwechsel, Inspektion oder Hauptuntersuchung rund um die Uhr buchbar, gerade in der Saison ein Segen.', option: 'booking' },
-      { icon: 'phone', title: 'App mit Erinnerungen', text: 'Erinnerung an Reifenwechsel und HU, dazu Aktionen der Werkstatt als Neuigkeit aufs Handy.', option: 'siteapp' },
-      { icon: 'spark', title: '„Fahrzeug abholbereit“', text: 'Automatische Nachricht an den Kunden, sobald das Auto fertig ist. Spart viele Telefonate.', option: 'portal' },
-    ],
-  },
-  {
-    id: 'lebensmittel',
-    label: 'Bäckerei & Metzgerei',
-    ideas: [
-      { icon: 'phone', title: 'Vorbestellen per App', text: 'Kunden bestellen Brötchen oder Grillfleisch vor und holen es ohne Warten ab.', option: 'siteapp' },
-      { icon: 'spark', title: 'Tagesangebote als News', text: 'Mittagstisch, Saisonware oder Aktionen als Nachricht direkt aufs Handy Ihrer Stammkunden.', option: 'siteapp' },
-      { icon: 'tools', title: 'Partyservice-Bestellung', text: 'Platten, Buffets und Torten online zusammenstellen, mit Abholtermin und klarer Übersicht für Sie.', option: 'shop' },
-    ],
-  },
-  {
-    id: 'friseur',
+    id: 'beauty',
     label: 'Friseur & Kosmetik',
     ideas: [
       { icon: 'calendar', title: 'Online-Terminbuchung', text: 'Freie Termine rund um die Uhr buchbar, mit Erinnerung, damit niemand den Termin vergisst.', option: 'booking' },
+      { icon: 'globe', title: 'Website mit Preisliste', text: 'Leistungen, Preise und Öffnungszeiten klar und schnell, auch auf dem Handy. Fertig in drei Tagen.', option: 'starter' },
       { icon: 'phone', title: 'App mit News & Treuepunkten', text: 'Stammkunden sammeln Punkte und erfahren als Erste von Aktionen.', option: 'siteapp' },
-      { icon: 'globe', title: 'Website mit Preisliste & Team', text: 'Leistungen, Preise und Ihr Team auf einen Blick, klar und schnell, auch auf dem Handy.', option: 'site' },
+    ],
+  },
+  {
+    id: 'gastgeber',
+    label: 'Ferienwohnung & Gastro',
+    ideas: [
+      { icon: 'globe', title: 'Eigene Website statt nur Portale', text: 'Fotos, Ausstattung, Lage und Preise auf Ihrer eigenen Seite. Direktanfragen sparen Provision.', option: 'starter' },
+      { icon: 'calendar', title: 'Belegungskalender & Anfrage', text: 'Gäste sehen freie Zeiträume und schicken direkt eine Anfrage mit Reisedaten.', option: 'booking' },
+      { icon: 'spark', title: 'Tageskarte & Neuigkeiten', text: 'Mittagstisch, Saisonkarte oder Veranstaltungen selbst aktualisieren, ohne Technikkenntnisse.', option: 'site' },
+    ],
+  },
+  {
+    id: 'handwerk',
+    label: 'Handwerk',
+    ideas: [
+      { icon: 'globe', title: 'Website mit Referenzen', text: 'Ihre schönsten Arbeiten in Szene gesetzt, mit Einzugsgebiet und Telefonnummer zum Antippen.', option: 'site' },
+      { icon: 'clipboard', title: 'Digitale Auftragszettel', text: 'Aufträge, Fotos und Unterschrift auf dem Handy statt auf Papier. Abends nichts mehr abtippen.', option: 'jobs' },
+      { icon: 'receipt', title: 'E-Rechnung einrichten', text: 'Rechnungen an Firmenkunden als XRechnung oder ZUGFeRD, passend zu Ihrer Software und Ihrem Steuerbüro.', option: 'erechnung' },
+    ],
+  },
+  {
+    id: 'laden',
+    label: 'Laden & Hofladen',
+    ideas: [
+      { icon: 'globe', title: 'Öffnungszeiten & Sortiment', text: 'Was es gibt, wann Sie offen haben und wo man parkt: die wichtigsten Infos in einer schnellen Seite.', option: 'starter' },
+      { icon: 'phone', title: 'Vorbestellen per App', text: 'Kunden bestellen vor und holen ohne Warten ab, mit Neuigkeiten zu Saisonware aufs Handy.', option: 'siteapp' },
+      { icon: 'tools', title: 'Bestellformular statt Online-Shop', text: 'Geschenkkörbe oder Saisonware online zusammenstellen, ohne den Aufwand eines kompletten Shops.', option: 'shop' },
+    ],
+  },
+  {
+    id: 'kurse',
+    label: 'Kurse & Unterricht',
+    ideas: [
+      { icon: 'calendar', title: 'Kursplan mit Anmeldung', text: 'Yoga, Nachhilfe oder Musikunterricht: Kurse ansehen und direkt anmelden, mit Teilnehmerliste für Sie.', option: 'booking' },
+      { icon: 'globe', title: 'Fertige Website mit Angebot', text: 'Über Sie, Ihre Kurse, Preise und Kontakt auf einer Seite. Schnell online, günstig im Unterhalt.', option: 'starter' },
+      { icon: 'users', title: 'Bereich für Teilnehmende', text: 'Unterlagen, Videos und Termine geschützt an einem Ort, statt sie per E-Mail zu verteilen.', option: 'portal' },
     ],
   },
   {
     id: 'sonst',
     label: 'Andere Branche',
     ideas: [
-      { icon: 'globe', title: 'Moderne Website', text: 'Gefunden werden, Vertrauen aufbauen, Anfragen bekommen: die Basis für jeden Betrieb.', option: 'site' },
+      { icon: 'globe', title: 'Schnell online', text: 'Gefunden werden, Vertrauen aufbauen, Anfragen bekommen: die fertige Website ist der günstigste Start.', option: 'starter' },
       { icon: 'clipboard', title: 'Papier digitalisieren', text: 'Formulare, Aufträge und Zeiterfassung digital statt auf Zetteln, genau passend zu Ihren Abläufen.', option: 'jobs' },
-      { icon: 'brain', title: 'KI sinnvoll einsetzen', text: 'Ein Workshop zeigt Ihrem Team, wo KI wirklich Zeit spart und worauf man achten muss.', option: 'ai' },
+      { icon: 'brain', title: 'KI sinnvoll einsetzen', text: 'Ein Workshop zeigt Ihnen, wo KI wirklich Zeit spart und worauf man achten muss.', option: 'ai' },
     ],
   },
 ]
 
-// ===== Angebots-Optionen (Empfehlungen im Digital-Check) =====
+// ===== Angebots-Optionen (Hinweis „Passt zu“ bei den Branchen-Ideen; auch im ausgeblendeten Digital-Check) =====
 export const offerOptions = {
-  site: { icon: 'globe', title: 'Einfache Website', text: 'Bis 6 Seiten, mobil optimiert, mit Google-Unternehmensprofil und Anfrageformular. Reicht für die meisten Betriebe als Start.', price: '1.490 €' },
+  starter: { icon: 'globe', title: 'Website Start', text: 'Fertige Website aus einer bewährten Vorlage, mit Ihrer Domain und E-Mail-Adresse. In drei Werktagen online.', price: '299 € + 29 €/Monat' },
+  site: { icon: 'globe', title: 'Website Standard', text: 'Bis 6 Seiten, mobil optimiert, mit Google-Unternehmensprofil und Anfrageformular. Für alle, die mehr als eine Seite brauchen.', price: '1.490 €' },
   siteapp: { icon: 'phone', title: 'Website + App im App Store', text: 'Ihre Website zusätzlich als App für iOS und Android: Kunden sehen aktuelle News per Push-Nachricht, vereinbaren Termine oder bestellen vor.', price: 'ab 4.900 €' },
   booking: { icon: 'calendar', title: 'Online-Terminbuchung', text: 'Kunden buchen selbst einen passenden Termin. Wird in Ihre Website eingebunden.', price: '+ 290 €' },
   shop: { icon: 'tools', title: 'Online-Bestellen & Konfigurator', text: 'Vorbestellung, Partyservice oder Konfigurator mit Richtpreis, ohne kompletten Online-Shop.', price: 'ab 1.900 €' },
   jobs: { icon: 'clipboard', title: 'Digitale Auftragszettel & Zeiterfassung', text: 'Aufträge, Fotos, Unterschriften und Arbeitszeiten auf dem Handy, alles sofort im Büro.', price: 'ab 6.900 €' },
   portal: { icon: 'users', title: 'Kundenportal', text: 'Kunden sehen Status, Termine und Dokumente online. Weniger Rückfragen, mehr Vertrauen.', price: 'ab 6.900 €' },
-  ai: { icon: 'brain', title: 'KI im Betrieb', text: 'Vom Workshop fürs Team bis zur lokalen KI, bei der Ihre Daten im Haus bleiben.', price: 'ab 590 €' },
+  ai: { icon: 'brain', title: 'KI im Alltag', text: 'Vom Workshop bis zur lokalen KI, bei der Ihre Daten im Haus bleiben.', price: 'ab 590 €' },
   a11y: { icon: 'users', title: 'Barrierefreie Website', text: 'Prüfung und Umsetzung nach WCAG 2.1, damit alle Menschen Ihre Seite nutzen können und Sie rechtlich auf der sicheren Seite sind.', price: 'Check 390 € · Umsetzung ab + 490 €' },
   erechnung: { icon: 'receipt', title: 'E-Rechnung', text: 'E-Rechnungen sicher empfangen und als XRechnung oder ZUGFeRD schreiben, passend zu Ihrer Software und Ihrem Steuerbüro.', price: 'Check 190 € · Einrichtung ab 490 €' },
   proto: { icon: 'compass', title: 'Erst testen: Prototyp', text: 'Ihre Idee als klickbarer Prototyp, bevor Sie viel Geld ausgeben. Wird daraus ein Projekt, wird der Preis voll angerechnet.', price: 'ab 149 €' },
@@ -591,7 +603,7 @@ export const bfsgInfo = {
 
 // ===== E-Rechnung – Kurzinfo =====
 export const eInvoiceInfo = {
-  title: 'E-Rechnung: ab 2027 Pflicht für größere, ab 2028 für alle Betriebe',
+  title: 'E-Rechnung: ab 2027 Pflicht für größere, ab 2028 für alle Unternehmen',
   text: 'Empfangen müssen alle Betriebe E-Rechnungen schon seit 2025. Ab dem 1. Januar 2027 müssen Betriebe mit mehr als 800.000 € Vorjahresumsatz Rechnungen an andere Unternehmen als E-Rechnung schreiben (XRechnung oder ZUGFeRD), ab dem 1. Januar 2028 alle. Eine PDF per E-Mail reicht dann nicht mehr. Ich prüfe Ihre Software und richte alles ein, Check ab 190 €.',
   note: 'Keine Steuerberatung.',
 }

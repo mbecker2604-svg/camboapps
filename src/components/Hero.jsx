@@ -253,7 +253,7 @@ export default function Hero() {
           die <Rotator words={rotatingWords} />.
         </h1>
         <p className="hero-lead hero-in" style={{ animationDelay: '.4s' }}>
-          Für kleine und mittlere Unternehmen, vor allem im Handwerk: Webseiten, Web-Apps, Apps und KI-Beratung,
+          Für Selbstständige und kleine Unternehmen: von der fertigen Website ab 299 € bis zu Apps und KI-Beratung,
           persönlich, verständlich und zu fairen Festpreisen.
         </p>
         <div className="hero-actions hero-in" style={{ animationDelay: '.55s' }}>

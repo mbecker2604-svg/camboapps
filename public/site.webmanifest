@@ -1,7 +1,7 @@
 {
   "name": "Cambo Apps Allgäu",
   "short_name": "Cambo Apps",
-  "description": "Webseiten, Apps & KI für Handwerk und Mittelstand aus Kempten",
+  "description": "Webseiten, Apps & KI für Selbstständige und kleine Unternehmen aus Kempten",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F6F8FC",

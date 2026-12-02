@@ -1,4 +1,4 @@
-// Füllt das Kontaktformular vor (z. B. aus dem Preisrechner, Digital-Check oder von einer Preiskarte).
+// Füllt das Kontaktformular vor (z. B. aus dem Preisrechner oder von einer Preiskarte).
 // Gibt es auf der aktuellen Seite schon ein Formular, wird nur dorthin gescrollt statt die Seite zu wechseln.
 export function prefillContact(message, subject, event) {
   if (typeof window === 'undefined') return

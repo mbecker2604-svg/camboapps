@@ -1,6 +1,6 @@
 # Preisliste Cambo Apps Allgäu – Entwurf
 
-Stand: 30.11.2026 · Zielgruppe: kleine und mittlere Unternehmen, vor allem Handwerksbetriebe
+Stand: 02.12.2026 · Zielgruppe: Selbstständige, Ein-Personen-Unternehmen und kleine Unternehmen
 **Strategie:** Einführungspreise etwa 30–40 % unter dem Marktniveau, um die ersten Kunden und Referenzen zu gewinnen. Nach den ersten Projekten (z. B. nach 10 Projekten oder zum 30.06.2027) schrittweise anheben.
 
 > Alle Preise sind Vorschläge. Vor Veröffentlichung klären: Umsatzsteuer (Kleinunternehmerregelung nach § 19 UStG oder Regelbesteuerung), siehe unten.
@@ -32,8 +32,8 @@ Stand: 30.11.2026 · Zielgruppe: kleine und mittlere Unternehmen, vor allem Hand
 
 | | |
 | --- | --- |
-| Rabatt | **25 % auf das erste Projekt** (z. B. Website Handwerk Standard 1.120 € statt 1.490 €) |
-| Dazu | **3 Monate Betreuung geschenkt** + kostenloser Digital-Check (60 Min.) |
+| Rabatt | **25 % auf das erste Projekt** (z. B. Website Standard 1.120 € statt 1.490 €) |
+| Dazu | **3 Monate Betreuung geschenkt** + kostenloses Erstgespräch mit Einschätzung (60 Min.) |
 | Gegenleistung | Projekt darf als Referenz gezeigt werden, kurzes ehrliches Feedback |
 | Gültigkeit | Aufträge bis 30.06.2027, solange Plätze frei sind |
 
@@ -45,10 +45,11 @@ Auf der Website mit Platzanzeige („Noch 5 von 5 Plätzen frei“). Steuerung i
 
 | Paket | Inhalt | Preis |
 | --- | --- | --- |
-| **Visitenkarte** | 1 Seite (Onepager), mobil optimiert, Kontakt & Anfahrt, Grundgerüst Impressum/Datenschutz, Google-Grundeinrichtung | **690 €** |
-| **Handwerk Standard** ⭐ | bis 6 Seiten, Leistungen, Referenz-Galerie, Anfrageformular, Google-Unternehmensprofil einrichten, Basis-SEO | **1.490 €** |
-| **Handwerk Plus** | bis 12 Seiten, alles aus Standard + Inhalte selbst pflegbar, Stellenanzeigen-Seite, Online-Terminbuchung eingebunden | **2.490 €** |
-| **Website + App** | Website zusätzlich als App für iOS & Android: Neuigkeiten per Push, Termine, Vorbestellungen, Inhalte selbst pflegbar | ab **4.900 €** |
+| **Website Start** ⭐ (Fertig-Website) | fertige Onepage-Vorlage in 3 Farbstilen, Domain sichern, E-Mail-Adresse einrichten, Grundgerüst Impressum/Datenschutz, SSL, in ca. 3 Werktagen online. Kunde liefert Texte, Fotos, Logo; kaum individuelle Anpassung | **299 €** + **29 €/Monat** (Hosting, Domain, E-Mail, Updates; Mindestlaufzeit 12 Monate, danach monatlich kündbar) |
+| **Visitenkarte** | 1 Seite (Onepager) im eigenen Design, mobil optimiert, Kontakt & Anfahrt, Grundgerüst Impressum/Datenschutz, Google-Grundeinrichtung | **690 €** |
+| **Standard** | bis 6 Seiten, Leistungen, Referenz-Galerie, Anfrageformular, Google-Unternehmensprofil einrichten, Basis-SEO | **1.490 €** |
+| **Plus** | bis 12 Seiten, alles aus Standard + Inhalte selbst pflegbar, Neuigkeiten/Blog, Online-Terminbuchung eingebunden | **2.490 €** |
+| **Website + App** (auf der Website unter „Apps & Web-Apps“) | Website zusätzlich als App für iOS & Android: Neuigkeiten per Push, Termine, Vorbestellungen, Inhalte selbst pflegbar | ab **4.900 €** |
 
 **Extras:** weitere Seite 120 € · Texte schreiben lassen 90 €/Seite · Umzug einer bestehenden Website ab 290 € · Mehrsprachigkeit ab 390 € · zusätzlich als App im App Store + 3.400 € · Fotos/Logo nach Aufwand
 
@@ -56,7 +57,7 @@ Auf der Website mit Platzanzeige („Noch 5 von 5 Plätzen frei“). Steuerung i
 Hintergrund: Seit 28.06.2025 gilt das Barrierefreiheitsstärkungsgesetz für Dienstleistungen im elektronischen Geschäftsverkehr mit Verbrauchern (z. B. Online-Shops, Vorbestellungen, Online-Terminbuchung). Kleinstunternehmen (< 10 Beschäftigte, ≤ 2 Mio. € Umsatz) sind bei Dienstleistungen ausgenommen; reine Informationsseiten sind meist nicht betroffen. Keine Rechtsberatung.
 
 **Alternative: Website im Abo** (keine Anfangsinvestition, ideal bei knapper Liquidität)
-Handwerk Standard + Betreuung Basis für **99 €/Monat**, Mindestlaufzeit 24 Monate.
+Standard + Betreuung Basis für **99 €/Monat**, Mindestlaufzeit 24 Monate.
 
 ## 2. Web-Apps & digitale Werkzeuge
 

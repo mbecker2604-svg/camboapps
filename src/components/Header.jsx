@@ -5,7 +5,6 @@ import { href } from '../router.js'
 
 const links = [
   { href: '/#leistungen', label: 'Leistungen' },
-  { href: '/#digital-check', label: 'Digital-Check' },
   { href: '/#beispiele', label: 'Beispiele' },
   { href: '/#preise', label: 'Preise' },
   { href: '/wissen/', label: 'Wissen' },
