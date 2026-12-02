@@ -863,40 +863,189 @@ function AiDemo() {
   )
 }
 
-/* ---------- Demo 0: Fertig-Template „Website Start“ (eine Vorlage, drei Farbstile) ---------- */
+/* ---------- Demo 0: Fertig-Template „Website Start“ – Beispiel Yoga-Studio (eine Vorlage, drei Farbstile) ---------- */
 const starterStyles = [
-  { id: 'klar', label: 'Klar' },
-  { id: 'warm', label: 'Warm' },
-  { id: 'nacht', label: 'Nacht' },
+  { id: 'salbei', label: 'Salbei' },
+  { id: 'terrakotta', label: 'Terrakotta' },
+  { id: 'abend', label: 'Abend' },
 ]
 
-const starterOffers = [
-  { title: 'Einzelcoaching', text: 'Ein Thema, das Sie gerade beschäftigt, in Ruhe sortiert. Vor Ort in Kempten oder per Video.', price: '90 € / 60 Min.' },
-  { title: 'Paket „Neustart“', text: 'Vier Termine für berufliche Veränderung: Standort bestimmen, Ziele klären, erste Schritte planen.', price: '320 €' },
-  { title: 'Workshop für Teams', text: 'Halber Tag zu Kommunikation oder Zusammenarbeit, für kleine Teams bis 10 Personen.', price: 'auf Anfrage' },
+const yogaClasses = [
+  { id: 'hatha', title: 'Hatha sanft', text: 'Ruhige Haltungen, bewusster Atem. Ideal zum Einstieg.', meta: '75 Min. · alle Level', pose: 'warrior' },
+  { id: 'vinyasa', title: 'Vinyasa Flow', text: 'Fließende Abfolgen im Rhythmus des Atems.', meta: '60 Min. · mit Vorkenntnis', pose: 'dog' },
+  { id: 'yin', title: 'Yin & Entspannung', text: 'Lange gehaltene Positionen, tiefes Loslassen.', meta: '75 Min. · alle Level', pose: 'child' },
+  { id: 'ruecken', title: 'Rücken-Yoga', text: 'Kräftigen und mobilisieren, perfekt nach dem Büro.', meta: '60 Min. · alle Level', pose: 'seated' },
 ]
 
-function StarterAvatar() {
+const yogaPlan = {
+  Mo: [['09:00', 'Hatha sanft'], ['18:30', 'Rücken-Yoga'], ['20:00', 'Yin & Entspannung']],
+  Di: [['07:00', 'Vinyasa Flow'], ['19:00', 'Hatha sanft']],
+  Mi: [['10:00', 'Rücken-Yoga'], ['18:30', 'Vinyasa Flow']],
+  Do: [['09:00', 'Hatha sanft'], ['19:00', 'Yin & Entspannung']],
+  Fr: [['07:00', 'Vinyasa Flow'], ['17:30', 'Hatha sanft']],
+  Sa: [['10:00', 'Vinyasa Flow'], ['11:45', 'Yin & Entspannung']],
+}
+
+const yogaPrices = [
+  { title: 'Probestunde', price: 'kostenlos', text: 'Einfach vorbeikommen und ausprobieren.' },
+  { title: '10er-Karte', price: '140 €', text: '6 Monate gültig, für alle Kurse.', hi: true },
+  { title: 'Monatsabo', price: '69 €', text: 'So oft Sie möchten, monatlich kündbar.' },
+]
+
+function YogaLogo() {
+  return (
+    <svg viewBox="0 0 40 40" className="yg-logo" aria-hidden="true">
+      <circle cx="20" cy="20" r="19" className="f-acc" />
+      <circle cx="20" cy="12.5" r="3.2" className="f-sun-on" />
+      <path d="M20 14.5c3.6 4 3.6 9.2 0 13.3-3.6-4.1-3.6-9.3 0-13.3z" className="f-on" />
+      <path d="M19.2 27.6c-5.2-.4-8.6-3.4-9.8-8.4 4.8.6 8.2 3.5 9.8 8.4z" className="f-on o-8" />
+      <path d="M20.8 27.6c5.2-.4 8.6-3.4 9.8-8.4-4.8.6-8.2 3.5-9.8 8.4z" className="f-on o-8" />
+      <path d="M9 30.5c3.7-1.6 7.3-1.6 11 0s7.3 1.6 11 0" className="s-on" fill="none" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+// Figuren als Linien-Illustration (Kopf + Glieder mit runden Enden)
+function Pose({ kind }) {
+  const limb = { className: 's-fig', fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round' }
+  if (kind === 'warrior')
+    return (
+      <g>
+        <path d="M80 58 L101 66 L106 82" {...limb} strokeWidth="6" />
+        <path d="M80 58 L54 82" {...limb} strokeWidth="6" />
+        <path d="M80 59 L80 37" {...limb} strokeWidth="9" />
+        <path d="M55 41 L105 41" {...limb} strokeWidth="5" />
+        <circle cx="80" cy="29" r="6" className="f-fig" />
+      </g>
+    )
+  if (kind === 'dog')
+    return (
+      <g>
+        <path d="M48 82 L84 40" {...limb} strokeWidth="7" />
+        <path d="M84 40 L112 80 L118 82" {...limb} strokeWidth="6" />
+        <circle cx="61" cy="69" r="6" className="f-fig" />
+      </g>
+    )
+  if (kind === 'child')
+    return (
+      <g>
+        <path d="M108 82 L80 82" {...limb} strokeWidth="6" />
+        <path d="M102 74 L80 80" {...limb} strokeWidth="7" />
+        <path d="M102 73 Q88 58 68 72" {...limb} strokeWidth="9" />
+        <path d="M68 74 L36 81" {...limb} strokeWidth="4.5" />
+        <circle cx="60" cy="77" r="5.5" className="f-fig" />
+      </g>
+    )
+  return (
+    <g>
+      <path d="M56 82 Q80 70 104 82" {...limb} strokeWidth="7" />
+      <path d="M80 76 L80 50" {...limb} strokeWidth="9" />
+      <path d="M78 55 Q66 64 64 76 M82 55 Q94 64 96 76" {...limb} strokeWidth="4.5" />
+      <circle cx="80" cy="41" r="6.5" className="f-fig" />
+    </g>
+  )
+}
+
+function ClassImage({ pose }) {
+  return (
+    <svg viewBox="0 14 160 78" className="yg-img" aria-hidden="true">
+      <rect width="160" height="100" className="f-wall" />
+      <circle cx="122" cy="30" r="40" className="f-blob" />
+      <circle cx="40" cy="22" r="10" className="f-sun o-6" />
+      <path d="M0 86 H160 V100 H0Z" className="f-wood" />
+      <rect x="30" y="82" width="100" height="5" rx="2.5" className="f-acc" />
+      <path d="M140 86 L136 70 L144 70Z" className="f-pot" />
+      <path d="M140 70 Q132 58 128 50 M140 70 Q142 56 146 46 M140 70 Q148 62 154 58" className="s-plant" fill="none" strokeWidth="2.4" strokeLinecap="round" />
+      <Pose kind={pose} />
+    </svg>
+  )
+}
+
+function YogaHero() {
+  return (
+    <svg viewBox="0 0 400 230" className="yg-hero-img" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="yg-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" className="s-sky1" />
+          <stop offset="1" className="s-sky2" />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="230" fill="url(#yg-sky)" />
+      <circle cx="160" cy="84" r="56" className="f-sun o-2" />
+      <circle cx="160" cy="84" r="28" className="f-sun" />
+      <path d="M196 46 l5 3 5-3 M212 56 l4 2.4 4-2.4 M184 38 l3.5 2 3.5-2" className="s-fig o-5" fill="none" strokeWidth="1.4" strokeLinecap="round" />
+      <path d="M0 152 L42 122 L84 138 L132 96 L174 128 L214 104 L254 134 L302 92 L352 126 L400 106 V230 H0Z" className="f-m3" />
+      <path d="M132 96 L124 104 L129 103 L133 106 L137 102 L141 104Z M302 92 L294 100 L299 99 L303 102 L307 98 L311 100Z" className="f-snow" />
+      <path d="M0 172 L62 142 L114 162 L172 130 L232 160 L292 138 L352 162 L400 144 V230 H0Z" className="f-m2" />
+      <path d="M150 230 C182 204 232 208 262 192 C292 178 334 184 400 176 V183 C336 191 298 187 270 200 C240 214 196 213 172 230Z" className="f-river" />
+      <path d="M0 192 C80 176 160 184 232 198 C302 212 362 204 400 198 V230 H0Z" className="f-m1" />
+      <rect x="66" y="189" width="72" height="5" rx="2.5" className="f-acc" />
+      {/* Baum-Haltung */}
+      <g strokeLinecap="round" strokeLinejoin="round" fill="none">
+        <path d="M102 153 L102 189" className="s-fig" strokeWidth="6.5" />
+        <path d="M99 154 L84 168 L100 173" className="s-fig" strokeWidth="6" />
+        <path d="M101 155 L101 129" className="s-fig" strokeWidth="10" />
+        <path d="M97 131 L89 114 L101 98 M105 131 L113 114 L101 98" className="s-fig" strokeWidth="4.5" />
+      </g>
+      <circle cx="101" cy="119" r="7" className="f-fig" />
+      <path d="M30 196 q2 -10 0 -16 M36 197 q3 -12 8 -18 M24 197 q-2 -8 -7 -12" className="s-plant" fill="none" strokeWidth="2.2" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function YogaStudio() {
+  return (
+    <svg viewBox="0 0 400 150" className="yg-studio" aria-hidden="true">
+      <rect width="400" height="150" className="f-wall" />
+      <rect x="120" y="14" width="160" height="80" rx="4" className="f-frame" />
+      <rect x="126" y="20" width="148" height="68" className="f-sky2" />
+      <circle cx="236" cy="50" r="12" className="f-sun" />
+      <path d="M126 70 L152 52 L170 62 L196 40 L220 60 L246 48 L274 64 V88 H126Z" className="f-m3" />
+      <path d="M126 80 L160 66 L192 76 L230 62 L274 78 V88 H126Z" className="f-m2" />
+      <rect x="198" y="20" width="4" height="68" className="f-frame" />
+      <path d="M0 104 H400 V150 H0Z" className="f-wood" />
+      <path d="M0 118 H400 M0 134 H400" className="s-line" strokeWidth="1" />
+      <path d="M70 110 L130 110 L122 140 L50 140Z" className="f-acc" />
+      <path d="M170 110 L230 110 L234 140 L166 140Z" className="f-mat2" />
+      <path d="M270 110 L330 110 L350 140 L278 140Z" className="f-mat3" />
+      <path d="M200 0 V8" className="s-fig" strokeWidth="1.5" />
+      <path d="M190 14 Q200 4 210 14Z" className="f-fig" />
+      <path d="M34 104 L28 80 L46 80 L40 104Z" className="f-pot" />
+      <path d="M37 80 Q22 62 18 44 M37 80 Q36 56 44 38 M37 80 Q50 64 58 54 M37 80 Q28 70 24 64" className="s-plant" fill="none" strokeWidth="3" strokeLinecap="round" />
+      <path d="M366 104 L362 88 L376 88 L372 104Z" className="f-pot" />
+      <path d="M369 88 Q360 76 358 66 M369 88 Q374 74 380 68" className="s-plant" fill="none" strokeWidth="2.6" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function YogaPortrait() {
   return (
     <svg viewBox="0 0 120 120" className="st-avatar" aria-hidden="true">
-      <circle cx="60" cy="60" r="60" className="st-av-bg" />
-      <circle cx="60" cy="48" r="20" className="st-av-fg" />
-      <path d="M22 112 Q26 78 60 76 Q94 78 98 112Z" className="st-av-fg" />
-      <path d="M40 46 Q42 22 62 24 Q82 26 80 50 Q78 36 62 36 Q48 36 40 46Z" className="st-av-hair" />
+      <circle cx="60" cy="60" r="60" className="f-blob" />
+      <path d="M24 120 Q28 86 60 84 Q92 86 96 120Z" className="f-cloth" />
+      <rect x="54" y="68" width="12" height="18" rx="5" className="f-skin" />
+      <circle cx="60" cy="27" r="9" className="f-hair" />
+      <path d="M40 54 Q40 32 60 32 Q80 32 80 54 Q80 46 72 42 Q62 38 48 44 Q42 48 40 54Z" className="f-hair" />
+      <ellipse cx="60" cy="56" rx="17" ry="19" className="f-skin" />
+      <path d="M43 52 Q46 38 60 37 Q72 37 77 50 Q66 42 52 46 Q46 48 43 52Z" className="f-hair" />
+      <path d="M53 58 q2 -1.6 4 0 M63 58 q2 -1.6 4 0" className="s-fig" fill="none" strokeWidth="1.4" strokeLinecap="round" />
+      <path d="M55 66 q5 3.5 10 0" className="s-fig" fill="none" strokeWidth="1.4" strokeLinecap="round" />
+      <circle cx="43.5" cy="62" r="1.6" className="f-sun" />
     </svg>
   )
 }
 
 function StarterDemo() {
-  const [style, setStyle] = useState('klar')
+  const [style, setStyle] = useState('salbei')
+  const [day, setDay] = useState('Mo')
+  const [form, setForm] = useState({ name: '', kurs: 'Hatha sanft' })
   const [sent, setSent] = useState(false)
-  const [msg, setMsg] = useState('')
   const scrollRef = useRef(null)
-  const refs = { angebot: useRef(null), ueber: useRef(null), kontakt: useRef(null) }
+  const refs = { kurse: useRef(null), preise: useRef(null), ueber: useRef(null), kontakt: useRef(null) }
   const jump = (k) => {
     const box = scrollRef.current
     const el = k === 'top' ? null : refs[k].current
-    if (box) box.scrollTo({ top: el ? el.offsetTop - 52 : 0, behavior: 'smooth' })
+    if (box) box.scrollTo({ top: el ? el.offsetTop - 50 : 0, behavior: 'smooth' })
   }
 
   return (
@@ -913,78 +1062,144 @@ function StarterDemo() {
           <span />
           <span />
           <span />
-          <div className="browser-url">🔒 lena-hartmann.de</div>
+          <div className="browser-url">🔒 illerblick-yoga.de</div>
         </div>
         <div className={`st st-${style}`} ref={scrollRef}>
           <header className="st-head">
             <button className="st-brand" onClick={() => jump('top')}>
-              <span className="st-mark">LH</span>
-              Lena Hartmann
+              <YogaLogo />
+              <span className="yg-word">
+                Illerblick<small>Yoga · Kempten</small>
+              </span>
             </button>
             <nav>
-              <button onClick={() => jump('angebot')}>Angebot</button>
+              <button onClick={() => jump('kurse')}>Kurse</button>
+              <button onClick={() => jump('preise')}>Preise</button>
               <button onClick={() => jump('ueber')}>Über mich</button>
-              <button className="st-nav-cta" onClick={() => jump('kontakt')}>Kontakt</button>
+              <button className="st-nav-cta" onClick={() => jump('kontakt')}>Probestunde</button>
             </nav>
           </header>
 
-          <section className="st-hero">
-            <svg className="st-blob" viewBox="0 0 200 200" aria-hidden="true">
-              <path d="M44 -58C57 -49 67 -34 71 -17C75 0 72 19 62 33C52 47 35 56 16 62C-3 68 -24 71 -40 62C-56 53 -67 32 -70 11C-73 -10 -68 -31 -55 -42C-42 -53 -21 -54 -2 -52C17 -50 31 -67 44 -58Z" transform="translate(100 100)" />
-            </svg>
-            <p className="st-kicker">Coaching & Beratung in Kempten</p>
-            <h4>Klarheit für Ihren nächsten Schritt.</h4>
-            <p>Ich begleite Menschen bei beruflichen Veränderungen, persönlich in Kempten oder online.</p>
-            <button className="st-btn" onClick={() => jump('kontakt')}>Kennenlerngespräch anfragen</button>
+          <section className="yg-hero">
+            <YogaHero />
+            <div className="yg-hero-text">
+              <p className="st-kicker">Yoga in Kempten an der Iller</p>
+              <h4>Ankommen. Durchatmen. Stark werden.</h4>
+              <p>Kleine Gruppen, viel Licht und ein Blick auf die Berge. Für Einsteiger und Geübte.</p>
+              <div className="yg-hero-btns">
+                <button className="st-btn" onClick={() => jump('kontakt')}>Kostenlose Probestunde</button>
+                <button className="st-btn st-btn-ghost" onClick={() => jump('kurse')}>Kursplan</button>
+              </div>
+            </div>
           </section>
 
-          <section className="st-sec" ref={refs.angebot}>
-            <h5>Angebot</h5>
-            <div className="st-cards">
-              {starterOffers.map((o) => (
-                <article key={o.title} className="st-card">
-                  <strong>{o.title}</strong>
-                  <p>{o.text}</p>
-                  <span>{o.price}</span>
+          <section className="st-sec" ref={refs.kurse}>
+            <p className="st-kicker">Kurse</p>
+            <h5>Finden Sie Ihren Stil</h5>
+            <div className="yg-classes">
+              {yogaClasses.map((c) => (
+                <article key={c.id} className="yg-class">
+                  <ClassImage pose={c.pose} />
+                  <div>
+                    <strong>{c.title}</strong>
+                    <p>{c.text}</p>
+                    <small>{c.meta}</small>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <div className="yg-plan">
+              <div className="yg-days" role="tablist" aria-label="Wochentag">
+                {Object.keys(yogaPlan).map((d) => (
+                  <button key={d} role="tab" aria-selected={day === d} className={day === d ? 'is-on' : ''} onClick={() => setDay(d)}>
+                    {d}
+                  </button>
+                ))}
+              </div>
+              <ul key={day}>
+                {yogaPlan[day].map(([t, k]) => (
+                  <li key={t}>
+                    <span>{t}</span>
+                    {k}
+                    <button
+                      onClick={() => {
+                        setForm((f) => ({ ...f, kurs: k }))
+                        setSent(false)
+                        jump('kontakt')
+                      }}
+                    >
+                      Platz anfragen
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+
+          <section className="yg-studio-wrap">
+            <YogaStudio />
+            <p>Licht, Holz und Bergblick: unser Studio für höchstens zwölf Menschen.</p>
+          </section>
+
+          <section className="st-sec" ref={refs.preise}>
+            <p className="st-kicker">Preise</p>
+            <h5>Einfach und fair</h5>
+            <div className="yg-prices">
+              {yogaPrices.map((p) => (
+                <article key={p.title} className={`yg-price ${p.hi ? 'is-hi' : ''}`}>
+                  <span>{p.title}</span>
+                  <strong>{p.price}</strong>
+                  <p>{p.text}</p>
                 </article>
               ))}
             </div>
           </section>
 
           <section className="st-sec st-about" ref={refs.ueber}>
-            <StarterAvatar />
+            <YogaPortrait />
             <div>
-              <h5>Über mich</h5>
-              <p>Ich bin Lena, ausgebildete Coachin und seit zwölf Jahren im Personalwesen zu Hause. Ich höre zu, stelle die richtigen Fragen und helfe Ihnen, selbst Antworten zu finden.</p>
+              <p className="st-kicker">Über mich</p>
+              <h5>Hallo, ich bin Mira</h5>
+              <p>Yogalehrerin mit 500-Stunden-Ausbildung und Physiotherapeutin. Ich unterrichte achtsam, mit Humor und mit Blick darauf, was Ihr Körper heute braucht.</p>
             </div>
           </section>
 
           <section className="st-sec" ref={refs.kontakt}>
-            <h5>Kontakt</h5>
+            <p className="st-kicker">Kontakt</p>
+            <h5>Probestunde anfragen</h5>
             <div className="st-contact">
               <ul>
-                <li>✉️ hallo@lena-hartmann.de</li>
-                <li>📞 0831 123 456 78</li>
-                <li>📍 Musterstraße 1, 87435 Kempten</li>
+                <li>✉️ hallo@illerblick-yoga.de</li>
+                <li>📞 0831 987 654 32</li>
+                <li>📍 Musterweg 7, 87435 Kempten</li>
               </ul>
               {sent ? (
-                <p className="st-sent">Danke! Ihre Nachricht ist angekommen. (Demo)</p>
+                <p className="st-sent">
+                  Danke, {form.name.split(' ')[0]}! Ihre Anfrage für „{form.kurs}“ ist angekommen. (Demo)
+                </p>
               ) : (
                 <form
                   onSubmit={(e) => {
                     e.preventDefault()
-                    if (msg.trim()) setSent(true)
+                    if (form.name.trim()) setSent(true)
                   }}
                 >
-                  <textarea rows="3" placeholder="Ihre Nachricht" value={msg} onChange={(e) => setMsg(e.target.value)} aria-label="Ihre Nachricht" />
-                  <button className="st-btn" type="submit" disabled={!msg.trim()}>Senden</button>
+                  <input placeholder="Ihr Name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} aria-label="Ihr Name" />
+                  <select value={form.kurs} onChange={(e) => setForm({ ...form, kurs: e.target.value })} aria-label="Kurs">
+                    {yogaClasses.map((c) => (
+                      <option key={c.id}>{c.title}</option>
+                    ))}
+                  </select>
+                  <button className="st-btn" type="submit" disabled={!form.name.trim()}>
+                    Anfrage senden
+                  </button>
                 </form>
               )}
             </div>
           </section>
 
           <footer className="st-foot">
-            © Lena Hartmann · Impressum · Datenschutz
+            <YogaLogo /> © Illerblick Yoga · Impressum · Datenschutz
           </footer>
         </div>
       </div>
@@ -996,11 +1211,11 @@ const examples = [
   {
     id: 'start',
     tab: 'Fertig-Website',
-    company: 'Lena Hartmann Coaching',
+    company: 'Illerblick Yoga',
     kind: 'Website Start',
     title: 'In drei Tagen professionell online',
-    situation: 'Eine selbstständige Coachin startet gerade. Sie braucht schnell einen seriösen Auftritt mit eigener Domain und E-Mail-Adresse, aber kein großes Budget.',
-    solution: 'Eine fertige Vorlage, gefüllt mit ihren Texten, Angeboten und ihrem Foto. Farbstil gewählt, Domain gesichert, E-Mail-Adresse eingerichtet, Impressum und Datenschutz angelegt. Probieren Sie die drei Farbstile aus.',
+    situation: 'Eine Yogalehrerin eröffnet ihr kleines Studio in Kempten. Sie braucht schnell einen schönen Auftritt mit eigener Domain und E-Mail-Adresse, aber kein großes Budget.',
+    solution: 'Die fertige Vorlage, gefüllt mit ihrem Logo, ihren Kursen, dem Kursplan, Preisen und Bildern. Farbstil gewählt, Domain gesichert, E-Mail-Adresse eingerichtet, Impressum und Datenschutz angelegt. Probieren Sie die drei Farbstile und den Kursplan aus.',
     package: 'Paket „Website Start“',
     price: '299 € + 29 €/Monat',
     benefit: 'Professionell auffindbar ab dem ersten Tag, ohne lange Abstimmung und zu planbaren Kosten.',

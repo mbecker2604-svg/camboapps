@@ -13,6 +13,7 @@
 
 ## Erledigt
 
+- **Beispiel „Fertig-Website“ neu als Yoga-Studio** (02.12.2026): fiktives Studio „Illerblick Yoga“ mit eigenem Logo (Lotus), gezeichneten Bildern (Baum-Haltung vor Allgäuer Bergen und Iller, vier Kurs-Bilder mit Yoga-Haltungen, Studio mit Bergblick, Porträt der Lehrerin), klickbarem Kursplan Mo–Sa, Preisen, Anfrageformular und drei Farbstilen Salbei, Terrakotta, Abend (je eigenes Layout im Kopfbereich).
 - **Zielgruppe umgestellt auf Selbstständige und kleine Unternehmen** (02.12.2026): Startbild, Leistungen, neuer Abschnitt „Für Selbstständige & kleine Unternehmen“ mit 8 Branchen (Coaching, Praxis, Fotografie, Friseur & Kosmetik, Ferienwohnung & Gastro, Handwerk, Laden, Kurse), Paketnamen „Standard“/„Plus“, FAQ, Fachartikel (neue Titel und Adressen), Google-Titel und -Beschreibungen, Vorschaubild. „Website + App“ steht jetzt unter „Apps & Web-Apps“.
 - **Fertig-Website „Website Start“** (02.12.2026): 299 € einmalig + 29 €/Monat (Hosting, Domain, E-Mail, Updates; 12 Monate Mindestlaufzeit, bitte prüfen). Preiskarte, FAQ, Hinweis im Preisrechner, Branchen-Ideen, `PREISE.md`, neues erstes Beispiel „Fertig-Website“ (Coachin Lena Hartmann, fiktiv) mit drei umschaltbaren Farbstilen Klar, Warm, Nacht.
 - **Digital-Check ausgeblendet** (02.12.2026): Abschnitt, Unterseite, Menü- und Footer-Link, Sitemap. Code bleibt (`DigitalCheck.jsx`, `digitalCheck` in `content.js`), Wiedereinschalten über `App.jsx`. Startangebot: „kostenloses Erstgespräch mit Einschätzung“ statt Digital-Check.
